@@ -6,99 +6,236 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://api.github.com; img-src 'self' data:; base-uri 'none'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="A curated, self-updating catalogue of tools, libraries, MCP servers and standards for designing with AI, with an honest caveat on every entry.">
-  <!-- Fallback repository, used when the page is not served from <owner>.github.io/<repo>. -->
+  <meta name="description" content="design-stack is a Claude Code skill that reads your project brief and chooses the UI/UX tools, libraries and MCP servers for it from a vetted catalogue, with the reason and the caveat for every choice.">
   <meta name="github-repo" content="Abd-Rahmane/ai-uiux-design-resources">
-  <title>Field guide to designing with AI</title>
+  <title>design-stack: a design stack chosen from your brief</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap">
   <link rel="stylesheet" href="styles.css">
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="landing.css">
+  <script type="module" src="landing.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#resource-list">Skip to resources</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="mat">
+  <header class="mat hero">
     <div class="mat-inner">
-      <a class="mat-repo" id="repo-link" href="https://github.com">View the repository on GitHub</a>
-      <h1>Field guide to designing with AI</h1>
-      <p class="mat-lede" id="lede">
-        Tools, libraries, MCP servers and standards for every stage of UI/UX work.
-        Each entry says what it is best for and what to watch out for.
+      <nav class="mat-nav" aria-label="Site">
+        <a href="./" aria-current="page">Design stack skill</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="https://github.com/Abd-Rahmane/ai-uiux-design-resources">GitHub</a>
+      </nav>
+      <h1>Hand your agent the brief. Get a design stack you can defend.</h1>
+      <p class="mat-lede">
+        design-stack is a Claude Code skill. It reads your project brief, picks tools from a
+        vetted catalogue, and writes down why it chose each one and what could go wrong with it.
       </p>
-      <nav class="ruler" id="stage-ruler" aria-label="Filter by lifecycle stage"></nav>
+      <div class="cmd">
+        <code id="install-command">/plugin install design-stack --marketplace Abd-Rahmane/ai-uiux-design-resources</code>
+        <button type="button" data-copy="install-command">Copy</button>
+      </div>
+      <p class="hero-actions">
+        <a href="https://github.com/Abd-Rahmane/ai-uiux-design-resources/blob/main/docs/09-using-the-design-stack-skill.md">Read the usage guide</a>
+        <a href="#example">See a full example</a>
+        <a href="catalogue.html">Browse the catalogue</a>
+      </p>
     </div>
   </header>
 
-  <main class="layout">
-    <section class="catalogue" aria-labelledby="resources-heading">
-      <h2 id="resources-heading" class="visually-hidden">Resources</h2>
+  <div class="exhibit">
+    <section class="sheet sheet-brief" aria-labelledby="exhibit-brief">
+      <h2 id="exhibit-brief">Lines from a brief</h2>
+      <p class="sheet-note">Kiln, a sample studio-management app for pottery studios.</p>
+      <ul class="quotes">
+        <li>“The repository is where decisions live. We do not maintain a separate design file today and would rather not start.”</li>
+        <li>“Free and open-source tools only, with at most one paid subscription under 30 USD a month.”</li>
+        <li>“WCAG 2.2 AA is required.”</li>
+        <li>“The marketing page must reach LCP under 2.5 seconds on a mid-range Android phone on 4G.”</li>
+        <li>“It must not look like generic SaaS.”</li>
+      </ul>
+    </section>
+    <section class="sheet" aria-labelledby="exhibit-stack">
+      <h2 id="exhibit-stack">What the skill did with them</h2>
+      <p class="sheet-note">Each choice comes from the catalogue, with its caveat carried into the plan.</p>
+      <ul class="picks">
+        <li><strong>No design tool</strong><span>Figma, Penpot and Tokens Studio were dropped because the team does not want a design file. Tokens live as CSS custom properties.</span></li>
+        <li><strong>shadcn/ui</strong><span>Accessible dialogs and forms in ten weeks. Its caveat is the template look, so the plan restyles it before the first screen.</span></li>
+        <li><strong>Motion, landing page only</strong><span>One scroll-linked section. Loaded after first paint to protect the LCP budget.</span></li>
+        <li><strong>Lenis, left out</strong><span>Changing how scroll feels is an assistive-technology risk under the AA requirement.</span></li>
+        <li><strong>Chrome DevTools MCP</strong><span>The brief sets a measured LCP target, and this server runs the traces.</span></li>
+      </ul>
+    </section>
+  </div>
 
-      <form class="filters" id="filters" role="search">
-        <label class="field field-search">
-          <span class="field-label">Search</span>
-          <input type="search" id="filter-query" name="q" autocomplete="off"
-                 placeholder="Name, category, or a job like “tokens”">
-        </label>
-        <label class="field">
-          <span class="field-label">Pricing</span>
-          <select id="filter-pricing" name="pricing">
-            <option value="">Any</option>
-            <option value="open-source">Open source</option>
-            <option value="free">Free</option>
-            <option value="freemium">Freemium</option>
-            <option value="paid">Paid</option>
-          </select>
-        </label>
-        <label class="check">
-          <input type="checkbox" id="filter-mcp" name="mcp">
-          <span>Has an MCP server</span>
-        </label>
-        <p class="filters-count" id="result-count" role="status"></p>
-      </form>
-
-      <div id="resource-list"></div>
+  <main class="landing-main" id="main">
+    <section class="section" aria-labelledby="how-heading">
+      <h2 id="how-heading">How a run goes</h2>
+      <ol class="steps">
+        <li><div><strong>It reads the brief and the project</strong><span>The brief or PRD you point it at, plus package.json, framework config and any tokens or components already there. What is installed outranks anything in the catalogue.</span></div></li>
+        <li><div><strong>It builds a requirement profile</strong><span>Product type, framework, team, budget, brand maturity, motion ambition, evidence available and constraints. Each value quotes the line of the brief behind it, and guesses are marked as assumptions.</span></div></li>
+        <li><div><strong>It asks, only if it must</strong><span>At most three questions, in one message, about facts that would change the stack.</span></div></li>
+        <li><div><strong>It chooses per stage, by fixed rules</strong><span>It lists the catalogue's candidates for each of seven lifecycle stages and removes any whose caveat hits one of your constraints.</span></div></li>
+        <li><div><strong>It shows you the stack and waits</strong><span>You approve or change it before any file is written.</span></div></li>
+        <li><div><strong>It writes the decision record and DESIGN.md</strong><span>Setup commands and MCP servers are proposed, not applied. Nothing is installed until you say so.</span></div></li>
+      </ol>
     </section>
 
-    <aside class="automation" aria-labelledby="automation-heading">
-      <h2 id="automation-heading">Automation</h2>
-      <p class="automation-intro">
-        Scheduled workflows keep this catalogue current. Every change arrives as a pull request.
+    <section class="section" id="example" aria-labelledby="example-heading">
+      <h2 id="example-heading">A full run, start to finish</h2>
+      <p class="section-lede">
+        Kiln is a made-up product with a one-page brief: a two-person team, Next.js already set up,
+        no brand, a ten-week deadline and four hard constraints. An agent followed the skill on that
+        brief in automatic mode, so it recorded assumptions instead of asking questions. What follows
+        is condensed from its output.
       </p>
-      <p class="notice" id="automation-status" role="status" hidden></p>
 
-      <ul class="workflow-list" id="workflow-list"></ul>
+      <h3>The path it chose</h3>
+      <p class="section-lede">
+        Design-Engineer: the brief makes the repository the source of truth, and the two-person team
+        ships code with no design file.
+      </p>
 
-      <h3>Pull requests waiting for review</h3>
-      <ul class="pr-list" id="pr-list"></ul>
+      <h3>The stack</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="example-heading">
+        <table>
+          <thead>
+            <tr><th scope="col">Job</th><th scope="col">Choice</th><th scope="col">Why it fits this brief</th><th scope="col">Caveat, and how the plan handles it</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Research</th><td>No tool. Six owner interviews, tagged by hand</td><td>Six sessions are few enough to synthesise by hand, and there is no live product</td><td class="caveat">Synthesis can drift into recollection, so each insight must cite at least three owners</td></tr>
+            <tr><th scope="row">Flows</th><td>Mermaid</td><td>Text diagrams diff in pull requests, matching “the repository is where decisions live”</td><td class="caveat">Layout tangles past about 30 nodes, so one diagram per flow</td></tr>
+            <tr><th scope="row">Colour</th><td>OKLCH Color Picker</td><td>AA contrast is required, and even lightness steps keep it predictable</td><td class="caveat">Not a palette manager, so the palette is small and hand-assembled with sRGB fallbacks</td></tr>
+            <tr><th scope="row">Type</th><td>Fontshare</td><td>No brand yet, and it must be free</td><td class="caveat">Popular faces are overused, so it picked less common ones and flagged the licence for reading</td></tr>
+            <tr><th scope="row">Icons</th><td>Lucide</td><td>The only icon set in the catalogue, and free</td><td class="caveat">A templated-UI tell, so a fixed icon list, always with a text label</td></tr>
+            <tr><th scope="row">Spec</th><td>DESIGN.md</td><td>The team builds with Claude Code, which produces generic UI without one</td><td class="caveat">Agents treat it as guidance, so a CI lint on raw values plus screenshot review</td></tr>
+            <tr><th scope="row">Components</th><td>shadcn/ui</td><td>Ten weeks, one frontend person, AA-compliant dialogs, menus and forms</td><td class="caveat">The most recognisable template look, so restyle before the first screen</td></tr>
+            <tr><th scope="row">Animation</th><td>Motion, landing page only</td><td>One scroll-linked section; the app uses CSS transitions</td><td class="caveat">Bundle size, so it loads only for that section, after first paint</td></tr>
+            <tr><th scope="row">Agent skill</th><td>Impeccable</td><td>A lone design engineer has no design reviewer</td><td class="caveat">Opinionated, so it is used only for critique, and DESIGN.md wins any conflict</td></tr>
+            <tr><th scope="row">Browser checks</th><td>Chrome DevTools MCP</td><td>The brief sets a measured LCP target</td><td class="caveat">Exposes the browser profile, so a dedicated empty profile and fixture data only</td></tr>
+            <tr><th scope="row">Accessibility</th><td>axe-core in CI</td><td>WCAG 2.2 AA is required</td><td class="caveat">Catches a minority of failures, so manual keyboard and screen-reader passes are scheduled</td></tr>
+            <tr><th scope="row">Standards</th><td>WCAG 2.2, ARIA Authoring Practices, NN/g heuristics</td><td>AA is required, web only, and there is no researcher</td><td class="caveat">Passing AA is not the same as usable, so tablet sessions with owners still run</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-      <form class="token-form" id="token-form">
-        <h3 id="token-heading">Run or pause workflows from here</h3>
-        <p id="token-help">
-          Paste a fine-grained GitHub token with <strong>Actions: read and write</strong> on this
-          repository. It stays in this browser tab and is sent only to api.github.com.
-        </p>
-        <label class="field">
-          <span class="field-label">GitHub token</span>
-          <input type="password" id="token-input" autocomplete="off" spellcheck="false"
-                 aria-describedby="token-help">
-        </label>
-        <div class="token-actions">
-          <button type="submit" class="button" id="token-connect">Connect token</button>
-          <button type="button" class="button button-quiet" id="token-forget" hidden>Forget token</button>
+      <div class="two-col">
+        <div>
+          <h3>What it turned down</h3>
+          <ul class="plain-list">
+            <li><strong>Three.js, Spline, shaders.</strong> No 3D in the brief, and their caveats hit the LCP budget.</li>
+            <li><strong>GSAP.</strong> Free but not open source, and more than one scroll section needs.</li>
+            <li><strong>NotebookLM, Microsoft Clarity, 21st.dev Magic.</strong> Each sends data to a third party, against the privacy rule.</li>
+            <li><strong>Storybook, Style Dictionary.</strong> Setup cost too high for two people in ten weeks with one output target.</li>
+            <li><strong>Awesome DESIGN.md.</strong> Starting from another company's look contradicts “must not look like generic SaaS”.</li>
+          </ul>
         </div>
-      </form>
-    </aside>
+        <div>
+          <h3>What it would not decide</h3>
+          <ul class="plain-list">
+            <li><strong>Eight open questions</strong> for the team, such as who draws the six illustrations the scroll section needs. Nothing in the catalogue fit the budget.</li>
+            <li><strong>Three items marked “decision needed”</strong> in DESIGN.md: clock and date format, how staff are identified on a shared tablet, and a logo mark.</li>
+            <li><strong>Eight assumptions</strong>, each labelled. One example: light theme only in the first release.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>The DESIGN.md it drafted</h3>
+      <p class="section-lede">
+        The brief asked for “warm, practical, a little tactile” and not generic SaaS. The draft argues
+        each choice from the pottery itself: grey because unfired stoneware is grey, cobalt because it
+        is the oxide potters brush onto bisque ware, and a slab face because that is what gets stamped
+        into the base of a pot.
+      </p>
+      <ul class="swatches" aria-label="Colour tokens from the drafted DESIGN.md">
+        <li class="swatch"><span class="swatch-chip chip-surface"></span><span class="swatch-name">surface</span><span class="swatch-value">oklch(95.5% 0.008 95)</span></li>
+        <li class="swatch"><span class="swatch-chip chip-text"></span><span class="swatch-name">text</span><span class="swatch-value">oklch(24% 0.015 80)</span></li>
+        <li class="swatch"><span class="swatch-chip chip-accent"></span><span class="swatch-name">accent</span><span class="swatch-value">oklch(41% 0.14 262)</span></li>
+        <li class="swatch"><span class="swatch-chip chip-border"></span><span class="swatch-name">border-strong</span><span class="swatch-value">oklch(56% 0.015 90)</span></li>
+        <li class="swatch"><span class="swatch-chip chip-danger"></span><span class="swatch-name">danger</span><span class="swatch-value">oklch(48% 0.17 28)</span></li>
+        <li class="swatch"><span class="swatch-chip chip-success"></span><span class="swatch-name">success</span><span class="swatch-value">oklch(45% 0.11 150)</span></li>
+      </ul>
+      <p class="section-lede">
+        Its signature detail is a stage strip: six square tiles, filled up to a piece's current stage,
+        with the stage always written beside it. Here it is drawn with the draft's own stage colours.
+      </p>
+      <p class="stage-strip" role="img" aria-label="Stage strip showing a piece at the fourth of six stages, bisque">
+        <span class="tile tile-wet"></span><span class="tile tile-leather"></span><span class="tile tile-bone"></span><span class="tile tile-bisque"></span><span class="tile tile-empty"></span><span class="tile tile-empty"></span>
+        <span class="stage-label">Bisque</span>
+      </p>
+      <p class="section-lede">
+        Type is Bespoke Slab for display and Archivo for text. Controls are 56 pixels tall because the
+        brief says staff work “with wet or dusty hands, often on a shared tablet”.
+      </p>
+
+      <p class="file-links">
+        <a href="https://github.com/Abd-Rahmane/ai-uiux-design-resources/blob/main/examples/kiln/BRIEF.md">Read the brief</a>
+        <a href="https://github.com/Abd-Rahmane/ai-uiux-design-resources/blob/main/examples/kiln/design-stack.md">Read the full decision record</a>
+        <a href="https://github.com/Abd-Rahmane/ai-uiux-design-resources/blob/main/examples/kiln/DESIGN.md">Read the full DESIGN.md</a>
+      </p>
+      <p class="sheet-note">
+        The contrast ratios in the draft were calculated from the colour values, not measured in a browser,
+        and the font licences were flagged for reading rather than confirmed. Another run on the same brief
+        could differ on close calls.
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="rules-heading">
+      <h2 id="rules-heading">The rules it chooses by</h2>
+      <p class="section-lede">They are plain text in one file, so you can read them and change them.</p>
+      <ul class="plain-list">
+        <li><strong>Keep what the project already uses.</strong> It does not add a second tool for a job that is covered.</li>
+        <li><strong>Eliminate by caveat.</strong> A paid tool is dropped on a free-only budget, a hosted service on private data, heavy WebGL on a performance budget.</li>
+        <li><strong>Match the ambition, and no more.</strong> No 3D library for a dashboard.</li>
+        <li><strong>One tool per job.</strong> One animation library, one icon set, one component foundation.</li>
+        <li><strong>Keep agent tooling small.</strong> At most three MCP servers and two design skills.</li>
+        <li><strong>Only what is in the catalogue.</strong> If nothing fits, it says so and describes the need, without naming a tool from memory.</li>
+      </ul>
+      <p class="file-links">
+        <a href="https://github.com/Abd-Rahmane/ai-uiux-design-resources/blob/main/skills/design-stack/SKILL.md">Read the skill's instructions</a>
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="catalogue-heading">
+      <h2 id="catalogue-heading">The catalogue behind it</h2>
+      <p class="section-lede">
+        Every entry records what the resource is best for and what to watch out for. Links, GitHub stars
+        and archive status are re-checked every Monday, and changes arrive as pull requests.
+      </p>
+      <div class="stats">
+        <p class="stat"><b id="stat-total">70+</b><span>resources</span></p>
+        <p class="stat"><b id="stat-stages">7</b><span>lifecycle stages</span></p>
+        <p class="stat"><b id="stat-mcp">—</b><span>with an MCP server</span></p>
+        <p class="stat"><b id="stat-open">—</b><span>open source</span></p>
+      </div>
+      <p class="sheet-note" id="stat-synced"></p>
+      <p class="file-links"><a href="catalogue.html">Browse and filter the catalogue</a></p>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-heading">
+      <h2 id="closing-heading">Try it on your next brief</h2>
+      <p>Install the plugin in Claude Code, then run it in the project you are starting.</p>
+      <div class="cmd">
+        <code id="install-command-2">/plugin install design-stack --marketplace Abd-Rahmane/ai-uiux-design-resources</code>
+        <button type="button" data-copy="install-command-2">Copy</button>
+      </div>
+      <div class="cmd">
+        <code id="run-command">/design-stack:design-stack docs/PRD.md</code>
+        <button type="button" data-copy="run-command">Copy</button>
+      </div>
+      <p>
+        Free and open source. It needs Claude Code and a written brief.
+        <a href="https://github.com/Abd-Rahmane/ai-uiux-design-resources/blob/main/docs/09-using-the-design-stack-skill.md">The usage guide</a>
+        covers what to put in the brief.
+      </p>
+    </section>
   </main>
 
   <footer class="footer">
     <p>
-      Generated from <code>data/resources.json</code>.
-      <a id="submit-link" href="https://github.com">Suggest a resource</a>
+      <a href="https://github.com/Abd-Rahmane/ai-uiux-design-resources">Source on GitHub</a>.
+      Kiln is a fictional product used for the example.
     </p>
   </footer>
-
-  <noscript><p class="notice notice-error">This page needs JavaScript to load the catalogue.</p></noscript>
 </body>
 </html>

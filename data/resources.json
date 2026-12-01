@@ -94,7 +94,7 @@
     "caveat": "No components, auto-layout or handoff, so anything worth keeping gets redrawn in a real design tool. Team workspaces are a paid add-on.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 136680,
+    "stars": 136682,
     "link_status": "ok"
   },
   {
@@ -180,6 +180,23 @@
     "link_status": "ok"
   },
   {
+    "id": "babylonjs",
+    "name": "Babylon.js",
+    "stage": "visual-direction-and-assets",
+    "category": "3D & Interactive",
+    "url": "https://www.babylonjs.com",
+    "github_repo": "BabylonJS/Babylon.js",
+    "pricing": "open-source",
+    "license": "Apache-2.0",
+    "mcp_support": false,
+    "best_for": "A full 3D engine with physics, a GUI layer, a scene inspector and a browser playground built in, suited to product configurators and app-like 3D where Three.js would need many add-ons.",
+    "caveat": "A larger bundle and a more engine-like API than Three.js, with fewer design-led examples and community helpers, so decorative hero scenes take more work for less payoff.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 26559,
+    "link_status": "ok"
+  },
+  {
     "id": "codrops",
     "name": "Codrops",
     "stage": "visual-direction-and-assets",
@@ -193,6 +210,23 @@
     "caveat": "Demos chase visual impact, not accessibility or performance budgets. Treat them as technique references and rebuild with reduced-motion, keyboard and mobile constraints.",
     "status": "active",
     "last_verified": "2026-12-01",
+    "link_status": "ok"
+  },
+  {
+    "id": "dotlottie",
+    "name": "dotLottie",
+    "stage": "visual-direction-and-assets",
+    "category": "Interactive Animation",
+    "url": "https://lottiefiles.com/dotlottie",
+    "github_repo": "LottieFiles/dotlottie-web",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "Shipping After Effects and Lottie animations in a compressed single-file format with theming and simple state machines, played by a small WebAssembly runtime on web and mobile.",
+    "caveat": "Interactivity is basic next to Rive, complex After Effects features do not all export, and long vector animations still cost CPU. Supply a static fallback for reduced motion.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 967,
     "link_status": "ok"
   },
   {
@@ -309,7 +343,7 @@
     "caveat": "You still need to understand Three.js when something breaks, per-frame React state updates wreck frame rate, and the canvas must be client-only in server-rendered apps.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 34070,
+    "stars": 34072,
     "link_status": "ok"
   },
   {
@@ -407,7 +441,24 @@
     "caveat": "Low level: you own the render loop, asset pipeline, disposal and performance. Frequent releases with breaking changes mean generated code often targets an older API.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 119978,
+    "stars": 119983,
+    "link_status": "ok"
+  },
+  {
+    "id": "threlte",
+    "name": "Threlte",
+    "stage": "visual-direction-and-assets",
+    "category": "3D & Interactive",
+    "url": "https://threlte.xyz",
+    "github_repo": "threlte/threlte",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "Declarative Three.js scenes as Svelte components, with helper packages for controls, physics and glTF loading. The equivalent of React Three Fiber for Svelte and SvelteKit projects.",
+    "caveat": "A much smaller community than React Three Fiber, so there are fewer examples and agents often answer with React syntax. You still need Three.js knowledge to debug scenes.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 3371,
     "link_status": "ok"
   },
   {
@@ -440,7 +491,7 @@
     "caveat": "These are third-party analyses, not the brands' real systems, and shipping one unchanged clones another company's look. Treat them as study material and write your own.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 130185,
+    "stars": 130188,
     "link_status": "ok"
   },
   {
@@ -474,7 +525,7 @@
     "caveat": "A young, Google-led format that is still changing. Agents treat it as guidance rather than a constraint, so you still need linting and visual review.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 29253,
+    "stars": 29255,
     "link_status": "ok"
   },
   {
@@ -507,7 +558,7 @@
     "caveat": "Plugin and community-file ecosystem is a fraction of Figma's, performance on very large files still lags, and importing Figma files loses fidelity.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 63032,
+    "stars": 63034,
     "link_status": "ok"
   },
   {
@@ -524,7 +575,7 @@
     "caveat": "Stories rot unless they are tested in CI, setup cost is high for small projects, and the MCP addon only helps if stories cover the states you care about.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 91835,
+    "stars": 91836,
     "link_status": "ok"
   },
   {
@@ -609,7 +660,7 @@
     "caveat": "Version 4 rewrote the API, so most tutorials and much model knowledge describe v3 syntax that no longer runs. Its plugin range and community are smaller than GSAP's.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 75316,
+    "stars": 75318,
     "link_status": "ok"
   },
   {
@@ -626,7 +677,7 @@
     "caveat": "A younger API with fewer community examples, so LLMs often write Radix-style props that do not exist. Feed your agent the docs before it writes code.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 11541,
+    "stars": 11542,
     "link_status": "ok"
   },
   {
@@ -643,7 +694,7 @@
     "caveat": "One practitioner's taste, tuned to restrained product UI. Coverage is mostly motion and interaction detail, so it will not fix layout, colour or content problems.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 61784,
+    "stars": 61799,
     "link_status": "ok"
   },
   {
@@ -677,7 +728,7 @@
     "caveat": "Read-only and unofficial. It skips Code Connect context, and a personal access token exposes every file your account can open.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 16355,
+    "stars": 16356,
     "link_status": "unverified"
   },
   {
@@ -694,7 +745,7 @@
     "caveat": "Guidance only, with no component or token library behind it, so results vary between runs. The star count shown belongs to the whole plugin directory, not this skill.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 48876,
+    "stars": 48881,
     "link_status": "ok"
   },
   {
@@ -711,7 +762,7 @@
     "caveat": "Not open source: the licence bars use in tools that compete with Webflow. In React it needs the useGSAP hook and careful cleanup, and agents often write outdated plugin imports.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 31627,
+    "stars": 31628,
     "link_status": "ok"
   },
   {
@@ -728,7 +779,7 @@
     "caveat": "It teaches correct API use, not taste: an agent will still over-animate unless you give it a motion spec. Check it against recent GSAP releases, as updates are infrequent.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 19378,
+    "stars": 19379,
     "link_status": "ok"
   },
   {
@@ -745,7 +796,7 @@
     "caveat": "By its own account it is strongest at refining interfaces that already exist, less so at new pages. Its opinionated rules can pull against an established brand.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 120124,
+    "stars": 120145,
     "link_status": "ok"
   },
   {
@@ -779,7 +830,7 @@
     "caveat": "The effects are instantly recognisable and easy to overuse. Verify prefers-reduced-motion handling yourself, and note that paid templates are sold separately.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 23770,
+    "stars": 23771,
     "link_status": "ok"
   },
   {
@@ -796,7 +847,7 @@
     "caveat": "Agents often emit the old framer-motion import and outdated APIs. The full bundle is sizeable unless you use LazyMotion, and some examples are paywalled.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 35950,
+    "stars": 35952,
     "link_status": "ok"
   },
   {
@@ -813,7 +864,7 @@
     "caveat": "Release pace slowed after the WorkOS acquisition and several long-standing issues remain open. Evaluate Base UI before starting a new system on it.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 19723,
+    "stars": 19727,
     "link_status": "ok"
   },
   {
@@ -830,8 +881,8 @@
     "caveat": "The Commons Clause bars reselling the components. Many effects are canvas or WebGL heavy, cost performance on mobile, and are quickly recognisable when used unchanged.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 53158,
-    "link_status": "unverified"
+    "stars": 53165,
+    "link_status": "ok"
   },
   {
     "id": "shadcn-ui",
@@ -847,7 +898,7 @@
     "caveat": "Unmodified, it is the most recognisable template look on the web. You inherit maintenance of every copied file, with no upgrade path but diffs.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 129649,
+    "stars": 129654,
     "link_status": "ok"
   },
   {
@@ -864,7 +915,7 @@
     "caveat": "It is a lookup table, not judgement: recommendations come from fixed lists, so projects in the same industry converge on the same picks. It needs Python installed locally.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 156835,
+    "stars": 156848,
     "link_status": "unverified"
   },
   {
@@ -914,7 +965,7 @@
     "caveat": "Chrome only, and it exposes everything in the attached browser profile to the agent. Use a dedicated profile, never your logged-in one.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 60063,
+    "stars": 60067,
     "link_status": "ok"
   },
   {
@@ -931,7 +982,7 @@
     "caveat": "Needs a paid plan or API credits and some comfort with a terminal or IDE. Without a DESIGN.md and screenshots in the loop it produces competent but generic UI.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 157749,
+    "stars": 157754,
     "link_status": "ok"
   },
   {
@@ -948,7 +999,7 @@
     "caveat": "Snapshots describe structure, not appearance, so pair them with screenshots for visual checks. Long sessions burn context quickly on large pages.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 40382,
+    "stars": 40388,
     "link_status": "ok"
   },
   {

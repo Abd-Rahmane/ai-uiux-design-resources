@@ -109,7 +109,9 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.9em;
   max-width: 88rem; margin: 0 auto;
   padding: var(--space-5) var(--gutter) 0;
 }
-.mat-repo { color: var(--mat-ink); font-size: var(--text-sm); }
+.mat-nav { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); font-size: var(--text-sm); }
+.mat-nav a { color: var(--mat-ink); }
+.mat-nav a[aria-current="page"] { font-weight: 600; text-decoration-thickness: 2px; text-decoration-color: var(--rule); }
 .mat h1 {
   margin-top: var(--space-6);
   max-width: 14ch;

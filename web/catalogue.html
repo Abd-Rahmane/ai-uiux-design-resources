@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://api.github.com; img-src 'self' data:; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="A curated, self-updating catalogue of tools, libraries, MCP servers and standards for designing with AI, with an honest caveat on every entry.">
+  <!-- Fallback repository, used when the page is not served from <owner>.github.io/<repo>. -->
+  <meta name="github-repo" content="Abd-Rahmane/ai-uiux-design-resources">
+  <title>Catalogue: field guide to designing with AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#resource-list">Skip to resources</a>
+
+  <header class="mat">
+    <div class="mat-inner">
+      <nav class="mat-nav" aria-label="Site">
+        <a href="./">Design stack skill</a>
+        <a href="catalogue.html" aria-current="page">Catalogue</a>
+        <a id="repo-link" href="https://github.com">GitHub</a>
+      </nav>
+      <h1>Field guide to designing with AI</h1>
+      <p class="mat-lede" id="lede">
+        Tools, libraries, MCP servers and standards for every stage of UI/UX work.
+        Each entry says what it is best for and what to watch out for.
+      </p>
+      <nav class="ruler" id="stage-ruler" aria-label="Filter by lifecycle stage"></nav>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="catalogue" aria-labelledby="resources-heading">
+      <h2 id="resources-heading" class="visually-hidden">Resources</h2>
+
+      <form class="filters" id="filters" role="search">
+        <label class="field field-search">
+          <span class="field-label">Search</span>
+          <input type="search" id="filter-query" name="q" autocomplete="off"
+                 placeholder="Name, category, or a job like “tokens”">
+        </label>
+        <label class="field">
+          <span class="field-label">Pricing</span>
+          <select id="filter-pricing" name="pricing">
+            <option value="">Any</option>
+            <option value="open-source">Open source</option>
+            <option value="free">Free</option>
+            <option value="freemium">Freemium</option>
+            <option value="paid">Paid</option>
+          </select>
+        </label>
+        <label class="check">
+          <input type="checkbox" id="filter-mcp" name="mcp">
+          <span>Has an MCP server</span>
+        </label>
+        <p class="filters-count" id="result-count" role="status"></p>
+      </form>
+
+      <div id="resource-list"></div>
+    </section>
+
+    <aside class="automation" aria-labelledby="automation-heading">
+      <h2 id="automation-heading">Automation</h2>
+      <p class="automation-intro">
+        Scheduled workflows keep this catalogue current. Every change arrives as a pull request.
+      </p>
+      <p class="notice" id="automation-status" role="status" hidden></p>
+
+      <ul class="workflow-list" id="workflow-list"></ul>
+
+      <h3>Pull requests waiting for review</h3>
+      <ul class="pr-list" id="pr-list"></ul>
+
+      <form class="token-form" id="token-form">
+        <h3 id="token-heading">Run or pause workflows from here</h3>
+        <p id="token-help">
+          Paste a fine-grained GitHub token with <strong>Actions: read and write</strong> on this
+          repository. It stays in this browser tab and is sent only to api.github.com.
+        </p>
+        <label class="field">
+          <span class="field-label">GitHub token</span>
+          <input type="password" id="token-input" autocomplete="off" spellcheck="false"
+                 aria-describedby="token-help">
+        </label>
+        <div class="token-actions">
+          <button type="submit" class="button" id="token-connect">Connect token</button>
+          <button type="button" class="button button-quiet" id="token-forget" hidden>Forget token</button>
+        </div>
+      </form>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Generated from <code>data/resources.json</code>.
+      <a id="submit-link" href="https://github.com">Suggest a resource</a>
+    </p>
+  </footer>
+
+  <noscript><p class="notice notice-error">This page needs JavaScript to load the catalogue.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "design-stack",
+  "description": "Reads a project brief or PRD and chooses the UI/UX tools, libraries and MCP servers for it from a vetted catalogue, then drafts DESIGN.md and the agent setup.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abd-Rahmane",
+    "url": "https://github.com/Abd-Rahmane"
+  },
+  "homepage": "https://abd-rahmane.github.io/ai-uiux-design-resources/",
+  "repository": "https://github.com/Abd-Rahmane/ai-uiux-design-resources",
+  "keywords": ["design", "ui", "ux", "design-system", "mcp"]
+}

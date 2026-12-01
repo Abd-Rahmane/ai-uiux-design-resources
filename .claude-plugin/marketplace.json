@@ -1,0 +1,15 @@
+{
+  "name": "uiux-field-guide",
+  "description": "A curated catalogue of AI-augmented UI/UX resources, with a skill that picks a design stack from a project brief.",
+  "owner": {
+    "name": "Abd-Rahmane",
+    "url": "https://github.com/Abd-Rahmane"
+  },
+  "plugins": [
+    {
+      "name": "design-stack",
+      "source": "./",
+      "description": "Reads a project brief or PRD and chooses the UI/UX tools, libraries and MCP servers for it from a vetted catalogue, then drafts DESIGN.md and the agent setup."
+    }
+  ]
+}

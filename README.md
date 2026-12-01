@@ -15,7 +15,8 @@ Every entry carries an honest *best for* and an honest *watch out for*. Links, s
 
 | If you want to… | Go to |
 | --- | --- |
-| Browse and filter the catalogue, and check on the automation | [The web page](https://abd-rahmane.github.io/ai-uiux-design-resources/) |
+| Have an agent choose a stack from your brief | [The design-stack skill](https://abd-rahmane.github.io/ai-uiux-design-resources/) |
+| Browse and filter the catalogue, and check on the automation | [The catalogue page](https://abd-rahmane.github.io/ai-uiux-design-resources/catalogue.html) |
 | Pick a complete toolchain today | [Recommended stacks](#recommended-stacks) |
 | Stop generated UI looking generic | [The 5 Anti-AI-Slop rules](docs/08-prompts-and-design-md-templates.md#the-5-anti-ai-slop-rules) |
 | Copy a `DESIGN.md` into your repo | [DESIGN.md starter](docs/08-prompts-and-design-md-templates.md#designmd-starter) |
@@ -36,6 +37,7 @@ Every entry carries an honest *best for* and an honest *watch out for*. Links, s
 | 06 | [Prototyping, Testing & QA](docs/06-prototyping-testing-and-qa.md) | Code-backed prototypes, predictive attention, WCAG 2.2 and CRO audits |
 | 07 | [Foundational UX Standards](docs/07-foundational-ux-standards.md) | UX psychology laws, usability heuristics, Apple HIG, Material Design, pattern galleries |
 | 08 | [Prompts & DESIGN.md Templates](docs/08-prompts-and-design-md-templates.md) | Copy-paste prompts, the 5 Anti-AI-Slop rules, a reusable `DESIGN.md` |
+| 09 | [Using the design-stack skill](docs/09-using-the-design-stack-skill.md) | Let an agent choose the stack from your brief; includes a full worked example |
 
 ## Recommended stacks
 
@@ -84,12 +86,12 @@ Generated from [`data/resources.json`](data/resources.json). Do not edit the tab
 | --- | --- | --- | --- | --- | --- |
 | 1 | **Research & Discovery** | [docs/01-research-and-discovery.md](docs/01-research-and-discovery.md) | 5 | 2 | 0 |
 | 2 | **IA, Flows & Wireframing** | [docs/02-ia-flows-and-wireframing.md](docs/02-ia-flows-and-wireframing.md) | 6 | 3 | 2 |
-| 3 | **Visual Direction & Assets** | [docs/03-visual-direction-and-assets.md](docs/03-visual-direction-and-assets.md) | 15 | 1 | 5 |
+| 3 | **Visual Direction & Assets** | [docs/03-visual-direction-and-assets.md](docs/03-visual-direction-and-assets.md) | 18 | 1 | 8 |
 | 4 | **UI Systems & Tokens** | [docs/04-ui-systems-and-tokens.md](docs/04-ui-systems-and-tokens.md) | 9 | 3 | 5 |
 | 5 | **AI Component Libraries & MCPs** | [docs/05-ai-component-libraries-and-mcps.md](docs/05-ai-component-libraries-and-mcps.md) | 17 | 5 | 12 |
 | 6 | **Prototyping, Testing & QA** | [docs/06-prototyping-testing-and-qa.md](docs/06-prototyping-testing-and-qa.md) | 7 | 3 | 3 |
 | 7 | **Foundational UX Standards** | [docs/07-foundational-ux-standards.md](docs/07-foundational-ux-standards.md) | 9 | 0 | 0 |
-| | **Total** | | **68** | **17** | **27** |
+| | **Total** | | **71** | **17** | **30** |
 
 _Last synced 2026-12-01. Stars and link health refresh every Monday._
 
@@ -120,13 +122,16 @@ _Last synced 2026-12-01. Stars and link health refresh every Monday._
 
 | Resource | Category | Pricing | MCP | Stars | Best for |
 | --- | --- | --- | --- | --- | --- |
+| [Babylon.js](https://www.babylonjs.com) | 3D & Interactive | open-source | — | [★ 26.6k](https://github.com/BabylonJS/Babylon.js) | A full 3D engine with physics, a GUI layer, a scene inspector and a browser playground built in, suited to product configurators and app-like 3D where Three.js would need many add-ons. |
 | [React Three Fiber](https://r3f.docs.pmnd.rs) | 3D & Interactive | open-source | — | [★ 34.1k](https://github.com/pmndrs/react-three-fiber) | Building Three.js scenes as React components with state and hooks, alongside the drei helpers for controls, loaders and staging. The practical route to 3D inside a React or Next.js app. |
 | [Spline](https://spline.design) | 3D & Interactive | freemium | — | — | Browser-based interactive 3D scenes for hero sections and product moments, with web embeds and React export that need no 3D pipeline. |
 | [Three.js](https://threejs.org) | 3D & Interactive | open-source | — | [★ 120.0k](https://github.com/mrdoob/three.js) | The standard WebGL and WebGPU library for custom 3D on the web: product viewers, shader backgrounds and interactive scenes, with the largest pool of examples for agents to draw on. |
+| [Threlte](https://threlte.xyz) | 3D & Interactive | open-source | — | [★ 3.4k](https://github.com/threlte/threlte) | Declarative Three.js scenes as Svelte components, with helper packages for controls, physics and glTF loading. The equivalent of React Three Fiber for Svelte and SvelteKit projects. |
 | [OKLCH Color Picker](https://oklch.com) | Color Systems | open-source | — | [★ 2.0k](https://github.com/evilmartians/oklch-picker) | Building perceptually even colour scales and checking P3 gamut limits, so lightness steps look uniform and contrast stays predictable. |
 | [Realtime Colors](https://www.realtimecolors.com) | Color Systems | free | — | — | Judging a palette and type pairing on a realistic page layout instead of isolated swatches, then exporting CSS variables or a Tailwind config. |
 | [Lucide](https://lucide.dev) | Icons | open-source | — | [★ 26.2k](https://github.com/lucide-icons/lucide) | A consistent 24px stroke icon set with tree-shakeable packages for every major framework. It is the icon vocabulary LLMs already know. |
 | [Midjourney](https://www.midjourney.com) | Image Generation | paid | — | — | Moodboards and art-direction exploration. Style references and personalisation hold a consistent aesthetic across dozens of images. |
+| [dotLottie](https://lottiefiles.com/dotlottie) | Interactive Animation | open-source | — | [★ 967](https://github.com/LottieFiles/dotlottie-web) | Shipping After Effects and Lottie animations in a compressed single-file format with theming and simple state machines, played by a small WebAssembly runtime on web and mobile. |
 | [Rive](https://rive.app) | Interactive Animation | freemium | — | [★ 1.0k](https://github.com/rive-app/rive-wasm) | Interactive vector animation driven by state machines, for icons, illustrations and loaders that respond to input, with small files and runtimes for web, iOS, Android and Flutter. |
 | [Paper Shaders](https://shaders.paper.design) | Shaders & Effects | open-source | — | [★ 4.1k](https://github.com/paper-design/shaders) | Ready-made canvas shaders (mesh gradients, grain, dithering, liquid metal) as React components or plain JS with no dependencies, for atmospheric backgrounds without writing GLSL. |
 | [Unicorn Studio](https://www.unicorn.studio) | Shaders & Effects | freemium | — | — | A no-code editor for layered WebGL effects and interactive hero scenes that exports an embed for Webflow, Framer or plain HTML, so designers ship shader work without a developer. |
@@ -164,7 +169,7 @@ _Last synced 2026-12-01. Stars and link health refresh every Monday._
 | [Anime.js](https://animejs.com) | Animation Library | open-source | — | [★ 75.3k](https://github.com/juliangarnier/anime) | A small modular animation engine for DOM, SVG and JS objects with timelines, staggering, scroll and drag utilities. A lighter, MIT-licensed alternative to GSAP. |
 | [GSAP](https://gsap.com) | Animation Library | free | — | [★ 31.6k](https://github.com/greensock/GSAP) | Timeline-sequenced and scroll-driven animation (ScrollTrigger, SplitText, MorphSVG) for marketing and storytelling pages. Every plugin has been free since the Webflow acquisition. |
 | [Motion](https://motion.dev) | Animation Library | open-source | — | [★ 36.0k](https://github.com/motiondivision/motion) | Production animation for React, Vue and vanilla JS (layout transitions, gestures, scroll-linking) with an API LLMs know well from Framer Motion. |
-| [shadcn/ui](https://ui.shadcn.com) | Component Registry | open-source | ✅ | [★ 129.6k](https://github.com/shadcn-ui/ui) | Copy-in React components you own and edit, plus a registry format and MCP server that let agents install and compose components correctly. |
+| [shadcn/ui](https://ui.shadcn.com) | Component Registry | open-source | ✅ | [★ 129.7k](https://github.com/shadcn-ui/ui) | Copy-in React components you own and edit, plus a registry format and MCP server that let agents install and compose components correctly. |
 | [Base UI](https://base-ui.com) | Headless Primitives | open-source | — | [★ 11.5k](https://github.com/mui/base-ui) | Actively developed headless React components from Radix, Floating UI and MUI alumni. A current foundation for building a custom design system. |
 | [Radix Primitives](https://www.radix-ui.com) | Headless Primitives | open-source | — | [★ 19.7k](https://github.com/radix-ui/primitives) | Unstyled, accessible behaviour for hard widgets (dialogs, menus, popovers) when you want full visual control without re-solving focus management. |
 | [21st.dev Magic](https://21st.dev) | MCP Server | freemium | ✅ | [★ 6.7k](https://github.com/21st-dev/magic-mcp) | Generating a UI component from a prompt inside your IDE, grounded in a community registry of shadcn-style components rather than model memory. |
@@ -178,7 +183,7 @@ _Last synced 2026-12-01. Stars and link health refresh every Monday._
 | --- | --- | --- | --- | --- | --- |
 | [axe-core](https://www.deque.com/axe/) | Accessibility Testing | open-source | — | [★ 7.9k](https://github.com/dequelabs/axe-core) | The rules engine behind most accessibility tooling. Run it in CI through Playwright or Storybook to block WCAG 2.2 A and AA regressions with few false positives. |
 | [Stark](https://www.getstark.co) | Accessibility Testing | freemium | — | — | Catching contrast, touch-target and focus-order problems inside Figma before handoff, with vision simulations that designers actually run. |
-| [Claude Code](https://www.anthropic.com/claude-code) | Agentic Coding | paid | ✅ | [★ 157.7k](https://github.com/anthropics/claude-code) | Code-backed prototyping in your real repository: it reads your components and tokens, connects MCP servers, and checks its own work in a browser. |
+| [Claude Code](https://www.anthropic.com/claude-code) | Agentic Coding | paid | ✅ | [★ 157.8k](https://github.com/anthropics/claude-code) | Code-backed prototyping in your real repository: it reads your components and tokens, connects MCP servers, and checks its own work in a browser. |
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP Server | open-source | ✅ | [★ 60.1k](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Agent-run performance traces, Lighthouse audits, console and network inspection in live Chrome, closing the loop between generated UI and measured quality. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP Server | open-source | ✅ | [★ 40.4k](https://github.com/microsoft/playwright-mcp) | Letting an agent drive a real browser through the accessibility tree to click through flows, fill forms and screenshot states at set breakpoints. |
 | [Attention Insight](https://attentioninsight.com) | Predictive Attention | paid | — | — | Predictive attention heatmaps on static mockups, to compare which layout variant makes the primary CTA most visually salient before any traffic. |
@@ -228,6 +233,33 @@ python3 scripts/sync_and_build.py             # full sync: links, GitHub stars, 
 python3 scripts/sync_and_build.py --offline   # validate and rebuild tables without network
 python3 scripts/sync_and_build.py --check     # exit 1 if generated files are out of date
 ```
+
+## Let an agent choose the stack for a project
+
+This repository is also a Claude Code plugin. Its `design-stack` skill reads a project brief or PRD, queries this catalogue, and proposes a stack with the reason and the caveat for every choice. It then drafts `docs/design-stack.md` and a `DESIGN.md` for that project.
+
+Install it once, inside Claude Code:
+
+```text
+/plugin install design-stack --marketplace Abd-Rahmane/ai-uiux-design-resources
+```
+
+On Claude Code versions before 2.1.275, use two steps instead:
+
+```text
+/plugin marketplace add Abd-Rahmane/ai-uiux-design-resources
+/plugin install design-stack@uiux-field-guide
+```
+
+Then, in any project:
+
+```text
+/design-stack:design-stack docs/PRD.md
+```
+
+or simply ask: *"Read the brief in docs/PRD.md and set up the design stack."* The skill shows its choices and waits for approval before writing files, and it proposes MCP servers and installs without applying them. Its rules live in [`skills/design-stack/SKILL.md`](skills/design-stack/SKILL.md).
+
+The [usage guide](docs/09-using-the-design-stack-skill.md) explains what to put in a brief and what comes back. A complete run on a sample brief is in [`examples/kiln/`](examples/kiln/), and the [landing page](https://abd-rahmane.github.io/ai-uiux-design-resources/) walks through it.
 
 ## Contributing
 
