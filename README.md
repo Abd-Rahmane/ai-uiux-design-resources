@@ -259,7 +259,7 @@ Then, in any project:
 
 or simply ask: *"Read the brief in docs/PRD.md and set up the design stack."* The skill shows its choices and waits for approval before writing files, and it proposes MCP servers and installs without applying them. Its rules live in [`skills/design-stack/SKILL.md`](skills/design-stack/SKILL.md).
 
-The [usage guide](docs/09-using-the-design-stack-skill.md) explains what to put in a brief and what comes back. A complete run on a sample brief is in [`examples/kiln/`](examples/kiln/), and the [landing page](https://abd-rahmane.github.io/ai-uiux-design-resources/) walks through it.
+Start from a template: [`templates/BRIEF.template.md`](templates/BRIEF.template.md) for a one-page brief, or [`templates/PRD.template.md`](templates/PRD.template.md) for a fuller PRD. The [usage guide](docs/09-using-the-design-stack-skill.md) explains what comes back. A complete run on a sample brief is in [`examples/kiln/`](examples/kiln/), and the [landing page](https://abd-rahmane.github.io/ai-uiux-design-resources/) walks through it.
 
 ## Contributing
 

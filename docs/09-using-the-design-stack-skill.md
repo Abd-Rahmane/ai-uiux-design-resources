@@ -48,7 +48,18 @@ The skill is only as good as the brief. It needs these facts; anything missing b
 | How much motion and 3D you want, and where | Prevents over- and under-building |
 | Accessibility level, privacy rules, performance budget, deadline | Each one eliminates resources by their caveat |
 
-A page is enough. See the sample at [`examples/kiln/BRIEF.md`](../examples/kiln/BRIEF.md).
+Two templates cover this. Copy one into your project and replace the text in `[BRACKETS]`:
+
+| Template | Use it when | Copy to |
+| --- | --- | --- |
+| [`templates/BRIEF.template.md`](../templates/BRIEF.template.md) | One page is enough: a new product, a small team, a first release | `BRIEF.md` |
+| [`templates/PRD.template.md`](../templates/PRD.template.md) | There are several flows, roles or measurable goals to describe | `docs/PRD.md` |
+
+```bash
+curl -o BRIEF.md https://raw.githubusercontent.com/Abd-Rahmane/ai-uiux-design-resources/main/templates/BRIEF.template.md
+```
+
+Write "not decided" instead of deleting a section: a stated unknown becomes a question, while a missing section becomes a guess. For a filled-in brief, see [`examples/kiln/BRIEF.md`](../examples/kiln/BRIEF.md).
 
 ## Run it
 

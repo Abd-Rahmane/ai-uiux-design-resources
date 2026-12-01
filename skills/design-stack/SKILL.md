@@ -9,7 +9,7 @@ Turn a project brief or PRD into a justified design stack and the files that put
 
 ## Inputs
 
-- **The brief.** A path given as an argument, a file the user names, or the conversation. If none is given, look for `PRD.md`, `BRIEF.md`, `docs/prd*`, `docs/brief*` or `README.md`. If nothing describes the product, ask for it and stop.
+- **The brief.** A path given as an argument, a file the user names, or the conversation. If none is given, look for `PRD.md`, `BRIEF.md`, `docs/prd*`, `docs/brief*` or `README.md`. If nothing describes the product, ask for it and stop. When the brief is missing or too thin, point the user to the templates in the catalogue repository (`templates/BRIEF.template.md` for a one-page brief, `templates/PRD.template.md` for a fuller PRD; under `${CLAUDE_PLUGIN_ROOT}/templates/` when installed as a plugin) and offer to copy one into the project for them to fill in. Do not fill a template in on the user's behalf from guesses.
 - **The catalogue.** Query it with the helper next to this file. It prints each resource's best use and its caveat:
 
   ```bash
