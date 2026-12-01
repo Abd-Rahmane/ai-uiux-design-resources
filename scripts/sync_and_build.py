@@ -80,7 +80,8 @@ GONE_CODES = frozenset({404, 410})
 BOT_BLOCK_CODES = frozenset({401, 403, 405, 406, 429, 451})
 
 HTTP_TIMEOUT_SECONDS = 20
-LINK_WORKERS = 12
+NETWORK_RETRIES = 2
+LINK_WORKERS = 8
 GITHUB_WORKERS = 6
 GITHUB_API = "https://api.github.com/repos/"
 USER_AGENT = "Mozilla/5.0 (compatible; ux-resource-link-checker/1.0)"
@@ -261,6 +262,11 @@ def check_link(url: str) -> dict:
     status, failure = http_status(url, "HEAD", headers)
     if status is None or status >= 400:
         # Many servers reject HEAD; a GET is the authoritative answer.
+        status, failure = http_status(url, "GET", headers)
+    for _attempt in range(NETWORK_RETRIES):
+        if failure != "network":
+            break
+        # Timeouts and resets are usually transient; do not flag on one miss.
         status, failure = http_status(url, "GET", headers)
     return {"state": classify_link(status, failure), "http": status, "failure": failure}
 

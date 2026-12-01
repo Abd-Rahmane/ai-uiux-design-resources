@@ -94,7 +94,7 @@
     "caveat": "No components, auto-layout or handoff, so anything worth keeping gets redrawn in a real design tool. Team workspaces are a paid add-on.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 136669,
+    "stars": 136680,
     "link_status": "ok"
   },
   {
@@ -127,7 +127,7 @@
     "caveat": "Auto-layout gets tangled past roughly 30 nodes and visual control is minimal, so split large flows into several small diagrams.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 91318,
+    "stars": 91320,
     "link_status": "ok"
   },
   {
@@ -180,6 +180,22 @@
     "link_status": "ok"
   },
   {
+    "id": "codrops",
+    "name": "Codrops",
+    "stage": "visual-direction-and-assets",
+    "category": "Tutorials & Demos",
+    "url": "https://tympanus.net/codrops/",
+    "github_repo": null,
+    "pricing": "free",
+    "license": "Proprietary (free to read)",
+    "mcp_support": false,
+    "best_for": "A long-running source of WebGL, GSAP and Three.js tutorials and demos with source code, useful for seeing how a specific award-style effect is actually built.",
+    "caveat": "Demos chase visual impact, not accessibility or performance budgets. Treat them as technique references and rebuild with reduced-motion, keyboard and mobile constraints.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "link_status": "ok"
+  },
+  {
     "id": "fontshare",
     "name": "Fontshare",
     "stage": "visual-direction-and-assets",
@@ -196,6 +212,23 @@
     "link_status": "ok"
   },
   {
+    "id": "higgsfield",
+    "name": "Higgsfield",
+    "stage": "visual-direction-and-assets",
+    "category": "Video Generation",
+    "url": "https://higgsfield.ai",
+    "github_repo": "higgsfield-ai/skills",
+    "pricing": "paid",
+    "license": "Proprietary",
+    "mcp_support": true,
+    "best_for": "Short cinematic product and brand clips with preset camera moves, with several video and image models behind one account that an agent can drive through its MCP server and skills.",
+    "caveat": "Credit pricing is hard to predict and varies by region, and MCP use needs a paid plan and is excluded from unlimited allowances. It makes marketing footage, not interface assets.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 2117,
+    "link_status": "ok"
+  },
+  {
     "id": "lucide",
     "name": "Lucide",
     "stage": "visual-direction-and-assets",
@@ -209,7 +242,7 @@
     "caveat": "Ubiquity makes it a tell for templated UI. Brand logos were removed, and the stroke-only style has no filled variants for active states.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 26183,
+    "stars": 26188,
     "link_status": "ok"
   },
   {
@@ -246,6 +279,40 @@
     "link_status": "ok"
   },
   {
+    "id": "paper-shaders",
+    "name": "Paper Shaders",
+    "stage": "visual-direction-and-assets",
+    "category": "Shaders & Effects",
+    "url": "https://shaders.paper.design",
+    "github_repo": "paper-design/shaders",
+    "pricing": "open-source",
+    "license": "Apache-2.0",
+    "mcp_support": false,
+    "best_for": "Ready-made canvas shaders (mesh gradients, grain, dithering, liquid metal) as React components or plain JS with no dependencies, for atmospheric backgrounds without writing GLSL.",
+    "caveat": "A fixed set of effects with parameters, not a shader toolkit. Full-bleed animated shaders cost battery and GPU time, so cap resolution and pause them off-screen.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 4071,
+    "link_status": "ok"
+  },
+  {
+    "id": "react-three-fiber",
+    "name": "React Three Fiber",
+    "stage": "visual-direction-and-assets",
+    "category": "3D & Interactive",
+    "url": "https://r3f.docs.pmnd.rs",
+    "github_repo": "pmndrs/react-three-fiber",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "Building Three.js scenes as React components with state and hooks, alongside the drei helpers for controls, loaders and staging. The practical route to 3D inside a React or Next.js app.",
+    "caveat": "You still need to understand Three.js when something breaks, per-frame React state updates wreck frame rate, and the canvas must be client-only in server-rendered apps.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 34070,
+    "link_status": "ok"
+  },
+  {
     "id": "realtime-colors",
     "name": "Realtime Colors",
     "stage": "visual-direction-and-assets",
@@ -278,6 +345,39 @@
     "link_status": "ok"
   },
   {
+    "id": "rive",
+    "name": "Rive",
+    "stage": "visual-direction-and-assets",
+    "category": "Interactive Animation",
+    "url": "https://rive.app",
+    "github_repo": "rive-app/rive-wasm",
+    "pricing": "freemium",
+    "license": "Proprietary editor (MIT runtimes)",
+    "mcp_support": false,
+    "best_for": "Interactive vector animation driven by state machines, for icons, illustrations and loaders that respond to input, with small files and runtimes for web, iOS, Android and Flutter.",
+    "caveat": "Its own editor and file format mean a learning curve and lock-in, team features need paid seats, and you must add reduced-motion handling yourself.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 1048,
+    "link_status": "ok"
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "stage": "visual-direction-and-assets",
+    "category": "Video Generation",
+    "url": "https://runwayml.com",
+    "github_repo": null,
+    "pricing": "freemium",
+    "license": "Proprietary",
+    "mcp_support": false,
+    "best_for": "Generating and then editing video in one place (image-to-video, restyling, a timeline editor) for hero loops and product films that need revisions rather than one-shot clips.",
+    "caveat": "Credits drain quickly at higher resolutions and durations, free output is watermarked, and commercial use needs a paid plan.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "link_status": "ok"
+  },
+  {
     "id": "spline",
     "name": "Spline",
     "stage": "visual-direction-and-assets",
@@ -291,6 +391,56 @@
     "caveat": "Scenes get heavy fast and can wreck LCP on mobile. Budget a static poster fallback and lazy-load the runtime. AI generation uses separate credits.",
     "status": "active",
     "last_verified": "2026-12-01",
+    "link_status": "ok"
+  },
+  {
+    "id": "threejs",
+    "name": "Three.js",
+    "stage": "visual-direction-and-assets",
+    "category": "3D & Interactive",
+    "url": "https://threejs.org",
+    "github_repo": "mrdoob/three.js",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "The standard WebGL and WebGPU library for custom 3D on the web: product viewers, shader backgrounds and interactive scenes, with the largest pool of examples for agents to draw on.",
+    "caveat": "Low level: you own the render loop, asset pipeline, disposal and performance. Frequent releases with breaking changes mean generated code often targets an older API.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 119978,
+    "link_status": "ok"
+  },
+  {
+    "id": "unicorn-studio",
+    "name": "Unicorn Studio",
+    "stage": "visual-direction-and-assets",
+    "category": "Shaders & Effects",
+    "url": "https://www.unicorn.studio",
+    "github_repo": null,
+    "pricing": "freemium",
+    "license": "Proprietary",
+    "mcp_support": false,
+    "best_for": "A no-code editor for layered WebGL effects and interactive hero scenes that exports an embed for Webflow, Framer or plain HTML, so designers ship shader work without a developer.",
+    "caveat": "Scenes embed through its hosted script, so you depend on the service staying up. Check what the free plan allows on commercial sites, and its look is now common on startup pages.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "link_status": "ok"
+  },
+  {
+    "id": "awesome-design-md",
+    "name": "Awesome DESIGN.md",
+    "stage": "ui-systems-and-tokens",
+    "category": "Agent Design Spec",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "github_repo": "VoltAgent/awesome-design-md",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "Ready-made DESIGN.md files reverse-engineered from well-known product sites. Useful as worked examples of the format or as a starting point to adapt.",
+    "caveat": "These are third-party analyses, not the brands' real systems, and shipping one unchanged clones another company's look. Treat them as study material and write your own.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 130185,
     "link_status": "ok"
   },
   {
@@ -324,7 +474,7 @@
     "caveat": "A young, Google-led format that is still changing. Agents treat it as guidance rather than a constraint, so you still need linting and visual review.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 29248,
+    "stars": 29253,
     "link_status": "ok"
   },
   {
@@ -357,7 +507,7 @@
     "caveat": "Plugin and community-file ecosystem is a fraction of Figma's, performance on very large files still lags, and importing Figma files loses fidelity.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 63022,
+    "stars": 63032,
     "link_status": "ok"
   },
   {
@@ -374,7 +524,7 @@
     "caveat": "Stories rot unless they are tested in CI, setup cost is high for small projects, and the MCP addon only helps if stories cover the states you care about.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 91832,
+    "stars": 91835,
     "link_status": "ok"
   },
   {
@@ -442,7 +592,24 @@
     "caveat": "Needs an API key with limited free generations. Output quality tracks whatever the community published, and your prompt goes to a third-party service.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 6705,
+    "stars": 6710,
+    "link_status": "ok"
+  },
+  {
+    "id": "anime-js",
+    "name": "Anime.js",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Animation Library",
+    "url": "https://animejs.com",
+    "github_repo": "juliangarnier/anime",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "A small modular animation engine for DOM, SVG and JS objects with timelines, staggering, scroll and drag utilities. A lighter, MIT-licensed alternative to GSAP.",
+    "caveat": "Version 4 rewrote the API, so most tutorials and much model knowledge describe v3 syntax that no longer runs. Its plugin range and community are smaller than GSAP's.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 75316,
     "link_status": "ok"
   },
   {
@@ -459,7 +626,24 @@
     "caveat": "A younger API with fewer community examples, so LLMs often write Radix-style props that do not exist. Feed your agent the docs before it writes code.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 11537,
+    "stars": 11541,
+    "link_status": "ok"
+  },
+  {
+    "id": "emil-kowalski-skills",
+    "name": "Emil Kowalski's Skills",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Agent Design Skill",
+    "url": "https://aiforui.dev/skills",
+    "github_repo": "emilkowalski/skills",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "Agent skills that encode a design engineer's rules for animation and interaction polish, such as easing choice, duration and when not to animate, with a review command.",
+    "caveat": "One practitioner's taste, tuned to restrained product UI. Coverage is mostly motion and interaction detail, so it will not fix layout, colour or content problems.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 61784,
     "link_status": "ok"
   },
   {
@@ -476,7 +660,7 @@
     "caveat": "Rate limits are tight on free and View seats, and results depend on file hygiene: unnamed layers and detached styles produce equally messy code.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 2250,
+    "stars": 2251,
     "link_status": "ok"
   },
   {
@@ -493,7 +677,92 @@
     "caveat": "Read-only and unofficial. It skips Code Connect context, and a personal access token exposes every file your account can open.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 16352,
+    "stars": 16355,
+    "link_status": "unverified"
+  },
+  {
+    "id": "frontend-design-skill",
+    "name": "Frontend Design Skill",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Agent Design Skill",
+    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design",
+    "github_repo": "anthropics/claude-plugins-official",
+    "pricing": "open-source",
+    "license": "Apache-2.0",
+    "mcp_support": false,
+    "best_for": "Anthropic's official Claude Code plugin that makes the agent commit to a palette, type pairing and layout plan, and critique that plan, before it writes interface code.",
+    "caveat": "Guidance only, with no component or token library behind it, so results vary between runs. The star count shown belongs to the whole plugin directory, not this skill.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 48876,
+    "link_status": "ok"
+  },
+  {
+    "id": "gsap",
+    "name": "GSAP",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Animation Library",
+    "url": "https://gsap.com",
+    "github_repo": "greensock/GSAP",
+    "pricing": "free",
+    "license": "GSAP Standard License",
+    "mcp_support": false,
+    "best_for": "Timeline-sequenced and scroll-driven animation (ScrollTrigger, SplitText, MorphSVG) for marketing and storytelling pages. Every plugin has been free since the Webflow acquisition.",
+    "caveat": "Not open source: the licence bars use in tools that compete with Webflow. In React it needs the useGSAP hook and careful cleanup, and agents often write outdated plugin imports.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 31627,
+    "link_status": "ok"
+  },
+  {
+    "id": "gsap-skills",
+    "name": "GSAP Skills",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Agent Design Skill",
+    "url": "https://github.com/greensock/gsap-skills",
+    "github_repo": "greensock/gsap-skills",
+    "pricing": "free",
+    "license": "GSAP Standard License",
+    "mcp_support": false,
+    "best_for": "Official skills that teach coding agents current GSAP usage (timelines, ScrollTrigger, plugin registration, React cleanup), removing the commonest mistakes in generated animation code.",
+    "caveat": "It teaches correct API use, not taste: an agent will still over-animate unless you give it a motion spec. Check it against recent GSAP releases, as updates are infrequent.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 19378,
+    "link_status": "ok"
+  },
+  {
+    "id": "impeccable",
+    "name": "Impeccable",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Agent Design Skill",
+    "url": "https://impeccable.style",
+    "github_repo": "pbakaus/impeccable",
+    "pricing": "open-source",
+    "license": "Apache-2.0",
+    "mcp_support": false,
+    "best_for": "Named design commands for coding agents (critique, audit, polish, bolder) plus a project brief file, so you can steer and review generated UI with a shared vocabulary.",
+    "caveat": "By its own account it is strongest at refining interfaces that already exist, less so at new pages. Its opinionated rules can pull against an established brand.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 120124,
+    "link_status": "ok"
+  },
+  {
+    "id": "lenis",
+    "name": "Lenis",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Smooth Scroll",
+    "url": "https://lenis.dev",
+    "github_repo": "darkroomengineering/lenis",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "Smooth scrolling that keeps the native scroll position, so position sticky, anchor links and scroll-linked animation keep working. A common base under GSAP ScrollTrigger pages.",
+    "caveat": "Changing how scroll feels is a usability risk: it can fight trackpads, nested scroll areas and assistive tech. Disable it for prefers-reduced-motion and test on low-end phones.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 17584,
     "link_status": "ok"
   },
   {
@@ -510,7 +779,7 @@
     "caveat": "The effects are instantly recognisable and easy to overuse. Verify prefers-reduced-motion handling yourself, and note that paid templates are sold separately.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 23758,
+    "stars": 23770,
     "link_status": "ok"
   },
   {
@@ -527,7 +796,7 @@
     "caveat": "Agents often emit the old framer-motion import and outdated APIs. The full bundle is sizeable unless you use LazyMotion, and some examples are paywalled.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 35938,
+    "stars": 35950,
     "link_status": "ok"
   },
   {
@@ -544,8 +813,25 @@
     "caveat": "Release pace slowed after the WorkOS acquisition and several long-standing issues remain open. Evaluate Base UI before starting a new system on it.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 19718,
+    "stars": 19723,
     "link_status": "ok"
+  },
+  {
+    "id": "react-bits",
+    "name": "React Bits",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Animated Components",
+    "url": "https://reactbits.dev",
+    "github_repo": "DavidHDev/react-bits",
+    "pricing": "free",
+    "license": "MIT + Commons Clause",
+    "mcp_support": false,
+    "best_for": "A large library of animated React pieces (text effects, backgrounds, cursors) that copy into your project in JavaScript or TypeScript, with CSS or Tailwind variants.",
+    "caveat": "The Commons Clause bars reselling the components. Many effects are canvas or WebGL heavy, cost performance on mobile, and are quickly recognisable when used unchanged.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 53158,
+    "link_status": "unverified"
   },
   {
     "id": "shadcn-ui",
@@ -561,8 +847,25 @@
     "caveat": "Unmodified, it is the most recognisable template look on the web. You inherit maintenance of every copied file, with no upgrade path but diffs.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 129629,
+    "stars": 129649,
     "link_status": "ok"
+  },
+  {
+    "id": "ui-ux-pro-max",
+    "name": "UI UX Pro Max",
+    "stage": "ai-component-libraries-and-mcps",
+    "category": "Agent Design Skill",
+    "url": "https://www.uupm.cc",
+    "github_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "A searchable database of UI styles, palettes, font pairings and per-industry rules that an agent queries to pick a design system before it writes any code.",
+    "caveat": "It is a lookup table, not judgement: recommendations come from fixed lists, so projects in the same industry converge on the same picks. It needs Python installed locally.",
+    "status": "active",
+    "last_verified": "2026-12-01",
+    "stars": 156835,
+    "link_status": "unverified"
   },
   {
     "id": "attention-insight",
@@ -594,7 +897,7 @@
     "caveat": "Automated rules catch only a minority of real WCAG failures. Keyboard, screen-reader and focus-order testing remain manual work.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 7942,
+    "stars": 7944,
     "link_status": "ok"
   },
   {
@@ -611,7 +914,7 @@
     "caveat": "Chrome only, and it exposes everything in the attached browser profile to the agent. Use a dedicated profile, never your logged-in one.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 60050,
+    "stars": 60063,
     "link_status": "ok"
   },
   {
@@ -628,7 +931,7 @@
     "caveat": "Needs a paid plan or API credits and some comfort with a terminal or IDE. Without a DESIGN.md and screenshots in the loop it produces competent but generic UI.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 157711,
+    "stars": 157749,
     "link_status": "ok"
   },
   {
@@ -645,7 +948,7 @@
     "caveat": "Snapshots describe structure, not appearance, so pair them with screenshots for visual checks. Long sessions burn context quickly on large pages.",
     "status": "active",
     "last_verified": "2026-12-01",
-    "stars": 40375,
+    "stars": 40382,
     "link_status": "ok"
   },
   {

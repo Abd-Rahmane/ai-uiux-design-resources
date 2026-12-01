@@ -84,12 +84,12 @@ Generated from [`data/resources.json`](data/resources.json). Do not edit the tab
 | --- | --- | --- | --- | --- | --- |
 | 1 | **Research & Discovery** | [docs/01-research-and-discovery.md](docs/01-research-and-discovery.md) | 5 | 2 | 0 |
 | 2 | **IA, Flows & Wireframing** | [docs/02-ia-flows-and-wireframing.md](docs/02-ia-flows-and-wireframing.md) | 6 | 3 | 2 |
-| 3 | **Visual Direction & Assets** | [docs/03-visual-direction-and-assets.md](docs/03-visual-direction-and-assets.md) | 7 | 0 | 2 |
-| 4 | **UI Systems & Tokens** | [docs/04-ui-systems-and-tokens.md](docs/04-ui-systems-and-tokens.md) | 8 | 3 | 4 |
-| 5 | **AI Component Libraries & MCPs** | [docs/05-ai-component-libraries-and-mcps.md](docs/05-ai-component-libraries-and-mcps.md) | 8 | 5 | 6 |
+| 3 | **Visual Direction & Assets** | [docs/03-visual-direction-and-assets.md](docs/03-visual-direction-and-assets.md) | 15 | 1 | 5 |
+| 4 | **UI Systems & Tokens** | [docs/04-ui-systems-and-tokens.md](docs/04-ui-systems-and-tokens.md) | 9 | 3 | 5 |
+| 5 | **AI Component Libraries & MCPs** | [docs/05-ai-component-libraries-and-mcps.md](docs/05-ai-component-libraries-and-mcps.md) | 17 | 5 | 12 |
 | 6 | **Prototyping, Testing & QA** | [docs/06-prototyping-testing-and-qa.md](docs/06-prototyping-testing-and-qa.md) | 7 | 3 | 3 |
 | 7 | **Foundational UX Standards** | [docs/07-foundational-ux-standards.md](docs/07-foundational-ux-standards.md) | 9 | 0 | 0 |
-| | **Total** | | **50** | **16** | **17** |
+| | **Total** | | **68** | **17** | **27** |
 
 _Last synced 2026-12-01. Stars and link health refresh every Monday._
 
@@ -120,19 +120,28 @@ _Last synced 2026-12-01. Stars and link health refresh every Monday._
 
 | Resource | Category | Pricing | MCP | Stars | Best for |
 | --- | --- | --- | --- | --- | --- |
+| [React Three Fiber](https://r3f.docs.pmnd.rs) | 3D & Interactive | open-source | — | [★ 34.1k](https://github.com/pmndrs/react-three-fiber) | Building Three.js scenes as React components with state and hooks, alongside the drei helpers for controls, loaders and staging. The practical route to 3D inside a React or Next.js app. |
 | [Spline](https://spline.design) | 3D & Interactive | freemium | — | — | Browser-based interactive 3D scenes for hero sections and product moments, with web embeds and React export that need no 3D pipeline. |
+| [Three.js](https://threejs.org) | 3D & Interactive | open-source | — | [★ 120.0k](https://github.com/mrdoob/three.js) | The standard WebGL and WebGPU library for custom 3D on the web: product viewers, shader backgrounds and interactive scenes, with the largest pool of examples for agents to draw on. |
 | [OKLCH Color Picker](https://oklch.com) | Color Systems | open-source | — | [★ 2.0k](https://github.com/evilmartians/oklch-picker) | Building perceptually even colour scales and checking P3 gamut limits, so lightness steps look uniform and contrast stays predictable. |
 | [Realtime Colors](https://www.realtimecolors.com) | Color Systems | free | — | — | Judging a palette and type pairing on a realistic page layout instead of isolated swatches, then exporting CSS variables or a Tailwind config. |
 | [Lucide](https://lucide.dev) | Icons | open-source | — | [★ 26.2k](https://github.com/lucide-icons/lucide) | A consistent 24px stroke icon set with tree-shakeable packages for every major framework. It is the icon vocabulary LLMs already know. |
 | [Midjourney](https://www.midjourney.com) | Image Generation | paid | — | — | Moodboards and art-direction exploration. Style references and personalisation hold a consistent aesthetic across dozens of images. |
+| [Rive](https://rive.app) | Interactive Animation | freemium | — | [★ 1.0k](https://github.com/rive-app/rive-wasm) | Interactive vector animation driven by state machines, for icons, illustrations and loaders that respond to input, with small files and runtimes for web, iOS, Android and Flutter. |
+| [Paper Shaders](https://shaders.paper.design) | Shaders & Effects | open-source | — | [★ 4.1k](https://github.com/paper-design/shaders) | Ready-made canvas shaders (mesh gradients, grain, dithering, liquid metal) as React components or plain JS with no dependencies, for atmospheric backgrounds without writing GLSL. |
+| [Unicorn Studio](https://www.unicorn.studio) | Shaders & Effects | freemium | — | — | A no-code editor for layered WebGL effects and interactive hero scenes that exports an embed for Webflow, Framer or plain HTML, so designers ship shader work without a developer. |
+| [Codrops](https://tympanus.net/codrops/) | Tutorials & Demos | free | — | — | A long-running source of WebGL, GSAP and Three.js tutorials and demos with source code, useful for seeing how a specific award-style effect is actually built. |
 | [Fontshare](https://www.fontshare.com) | Typography | free | — | — | Free, commercially usable display and text families (Satoshi, Clash, General Sans) that get a project out of the Inter and Roboto default. |
 | [Recraft](https://www.recraft.ai) | Vector & Illustration Generation | freemium | — | — | Generating real, editable SVG icons and illustrations in a locked brand style. One of the few generators that outputs true vectors. |
+| [Higgsfield](https://higgsfield.ai) | Video Generation | paid | ✅ | [★ 2.1k](https://github.com/higgsfield-ai/skills) | Short cinematic product and brand clips with preset camera moves, with several video and image models behind one account that an agent can drive through its MCP server and skills. |
+| [Runway](https://runwayml.com) | Video Generation | freemium | — | — | Generating and then editing video in one place (image-to-video, restyling, a timeline editor) for hero loops and product films that need revisions rather than one-shot clips. |
 
 #### 4 · UI Systems & Tokens
 
 | Resource | Category | Pricing | MCP | Stars | Best for |
 | --- | --- | --- | --- | --- | --- |
-| [DESIGN.md](https://github.com/google-labs-code/design.md) | Agent Design Spec | open-source | — | [★ 29.2k](https://github.com/google-labs-code/design.md) | A plain-text format pairing exact token values with the reasoning behind them, so coding agents apply your system instead of their defaults. |
+| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | Agent Design Spec | open-source | — | [★ 130.2k](https://github.com/VoltAgent/awesome-design-md) | Ready-made DESIGN.md files reverse-engineered from well-known product sites. Useful as worked examples of the format or as a starting point to adapt. |
+| [DESIGN.md](https://github.com/google-labs-code/design.md) | Agent Design Spec | open-source | — | [★ 29.3k](https://github.com/google-labs-code/design.md) | A plain-text format pairing exact token values with the reasoning behind them, so coding agents apply your system instead of their defaults. |
 | [Storybook](https://storybook.js.org) | Component Workshop | open-source | ✅ | [★ 91.8k](https://github.com/storybookjs/storybook) | The living inventory of coded components and their states. Its MCP addon lets agents look up real props and stories instead of inventing an API. |
 | [Style Dictionary](https://styledictionary.com) | Design Tokens | open-source | — | [★ 4.9k](https://github.com/style-dictionary/style-dictionary) | Compiling one token source into CSS variables, Tailwind themes, iOS and Android outputs in CI. The de facto build step for DTCG tokens. |
 | [Tokens Studio for Figma](https://tokens.studio) | Design Tokens | freemium | — | [★ 1.6k](https://github.com/tokens-studio/figma-plugin) | Managing tokens as JSON inside Figma with Git sync, so the same token file drives both Figma styles and code through Style Dictionary. |
@@ -145,14 +154,23 @@ _Last synced 2026-12-01. Stars and link health refresh every Monday._
 
 | Resource | Category | Pricing | MCP | Stars | Best for |
 | --- | --- | --- | --- | --- | --- |
+| [Emil Kowalski's Skills](https://aiforui.dev/skills) | Agent Design Skill | open-source | — | [★ 61.8k](https://github.com/emilkowalski/skills) | Agent skills that encode a design engineer's rules for animation and interaction polish, such as easing choice, duration and when not to animate, with a review command. |
+| [Frontend Design Skill](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design) | Agent Design Skill | open-source | — | [★ 48.9k](https://github.com/anthropics/claude-plugins-official) | Anthropic's official Claude Code plugin that makes the agent commit to a palette, type pairing and layout plan, and critique that plan, before it writes interface code. |
+| [GSAP Skills](https://github.com/greensock/gsap-skills) | Agent Design Skill | free | — | [★ 19.4k](https://github.com/greensock/gsap-skills) | Official skills that teach coding agents current GSAP usage (timelines, ScrollTrigger, plugin registration, React cleanup), removing the commonest mistakes in generated animation code. |
+| [Impeccable](https://impeccable.style) | Agent Design Skill | open-source | — | [★ 120.1k](https://github.com/pbakaus/impeccable) | Named design commands for coding agents (critique, audit, polish, bolder) plus a project brief file, so you can steer and review generated UI with a shared vocabulary. |
+| [UI UX Pro Max](https://www.uupm.cc) | Agent Design Skill | open-source | — | [★ 156.8k](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | A searchable database of UI styles, palettes, font pairings and per-industry rules that an agent queries to pick a design system before it writes any code. |
 | [Magic UI](https://magicui.design) | Animated Components | open-source | ✅ | [★ 23.8k](https://github.com/magicuidesign/magicui) | Drop-in animated landing-page pieces (marquees, bento grids, animated beams) installed through the shadcn CLI or its own MCP server. |
-| [Motion](https://motion.dev) | Animation Library | open-source | — | [★ 35.9k](https://github.com/motiondivision/motion) | Production animation for React, Vue and vanilla JS (layout transitions, gestures, scroll-linking) with an API LLMs know well from Framer Motion. |
+| [React Bits](https://reactbits.dev) | Animated Components | free | — | [★ 53.2k](https://github.com/DavidHDev/react-bits) | A large library of animated React pieces (text effects, backgrounds, cursors) that copy into your project in JavaScript or TypeScript, with CSS or Tailwind variants. |
+| [Anime.js](https://animejs.com) | Animation Library | open-source | — | [★ 75.3k](https://github.com/juliangarnier/anime) | A small modular animation engine for DOM, SVG and JS objects with timelines, staggering, scroll and drag utilities. A lighter, MIT-licensed alternative to GSAP. |
+| [GSAP](https://gsap.com) | Animation Library | free | — | [★ 31.6k](https://github.com/greensock/GSAP) | Timeline-sequenced and scroll-driven animation (ScrollTrigger, SplitText, MorphSVG) for marketing and storytelling pages. Every plugin has been free since the Webflow acquisition. |
+| [Motion](https://motion.dev) | Animation Library | open-source | — | [★ 36.0k](https://github.com/motiondivision/motion) | Production animation for React, Vue and vanilla JS (layout transitions, gestures, scroll-linking) with an API LLMs know well from Framer Motion. |
 | [shadcn/ui](https://ui.shadcn.com) | Component Registry | open-source | ✅ | [★ 129.6k](https://github.com/shadcn-ui/ui) | Copy-in React components you own and edit, plus a registry format and MCP server that let agents install and compose components correctly. |
 | [Base UI](https://base-ui.com) | Headless Primitives | open-source | — | [★ 11.5k](https://github.com/mui/base-ui) | Actively developed headless React components from Radix, Floating UI and MUI alumni. A current foundation for building a custom design system. |
 | [Radix Primitives](https://www.radix-ui.com) | Headless Primitives | open-source | — | [★ 19.7k](https://github.com/radix-ui/primitives) | Unstyled, accessible behaviour for hard widgets (dialogs, menus, popovers) when you want full visual control without re-solving focus management. |
 | [21st.dev Magic](https://21st.dev) | MCP Server | freemium | ✅ | [★ 6.7k](https://github.com/21st-dev/magic-mcp) | Generating a UI component from a prompt inside your IDE, grounded in a community registry of shadcn-style components rather than model memory. |
-| [Figma MCP Server](https://developers.figma.com/docs/figma-mcp-server/) | MCP Server | freemium | ✅ | [★ 2.2k](https://github.com/figma/mcp-server-guide) | Giving a coding agent real design context (frame structure, variables, Code Connect mappings) instead of a screenshot, for faithful design-to-code. |
+| [Figma MCP Server](https://developers.figma.com/docs/figma-mcp-server/) | MCP Server | freemium | ✅ | [★ 2.3k](https://github.com/figma/mcp-server-guide) | Giving a coding agent real design context (frame structure, variables, Code Connect mappings) instead of a screenshot, for faithful design-to-code. |
 | [Framelink MCP for Figma](https://www.framelink.ai) | MCP Server | open-source | ✅ | [★ 16.4k](https://github.com/GLips/Figma-Context-MCP) | A free community Figma MCP that trims API responses down to layout and style essentials and works on any Figma plan through a personal access token. |
+| [Lenis](https://lenis.dev) | Smooth Scroll | open-source | — | [★ 17.6k](https://github.com/darkroomengineering/lenis) | Smooth scrolling that keeps the native scroll position, so position sticky, anchor links and scroll-linked animation keep working. A common base under GSAP ScrollTrigger pages. |
 
 #### 6 · Prototyping, Testing & QA
 
@@ -161,7 +179,7 @@ _Last synced 2026-12-01. Stars and link health refresh every Monday._
 | [axe-core](https://www.deque.com/axe/) | Accessibility Testing | open-source | — | [★ 7.9k](https://github.com/dequelabs/axe-core) | The rules engine behind most accessibility tooling. Run it in CI through Playwright or Storybook to block WCAG 2.2 A and AA regressions with few false positives. |
 | [Stark](https://www.getstark.co) | Accessibility Testing | freemium | — | — | Catching contrast, touch-target and focus-order problems inside Figma before handoff, with vision simulations that designers actually run. |
 | [Claude Code](https://www.anthropic.com/claude-code) | Agentic Coding | paid | ✅ | [★ 157.7k](https://github.com/anthropics/claude-code) | Code-backed prototyping in your real repository: it reads your components and tokens, connects MCP servers, and checks its own work in a browser. |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP Server | open-source | ✅ | [★ 60.0k](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Agent-run performance traces, Lighthouse audits, console and network inspection in live Chrome, closing the loop between generated UI and measured quality. |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP Server | open-source | ✅ | [★ 60.1k](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Agent-run performance traces, Lighthouse audits, console and network inspection in live Chrome, closing the loop between generated UI and measured quality. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP Server | open-source | ✅ | [★ 40.4k](https://github.com/microsoft/playwright-mcp) | Letting an agent drive a real browser through the accessibility tree to click through flows, fill forms and screenshot states at set breakpoints. |
 | [Attention Insight](https://attentioninsight.com) | Predictive Attention | paid | — | — | Predictive attention heatmaps on static mockups, to compare which layout variant makes the primary CTA most visually salient before any traffic. |
 | [v0](https://v0.app) | Prompt-to-App Prototyping | freemium | — | — | Turning a prompt, screenshot or Figma frame into a running Next.js and shadcn/ui prototype you can deploy and share by URL in minutes. |
