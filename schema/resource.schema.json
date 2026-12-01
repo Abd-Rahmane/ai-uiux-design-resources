@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resource.schema.json",
+  "title": "Curated AI-augmented UI/UX resource",
+  "description": "One entry in data/resources.json. Every field in `required` must be written by a human or Claude; `stars` and `link_status` are maintained by scripts/sync_and_build.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "stage",
+    "category",
+    "url",
+    "github_repo",
+    "pricing",
+    "license",
+    "mcp_support",
+    "best_for",
+    "caveat",
+    "status",
+    "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "description": "Stable kebab-case identifier. Never reuse or rename once merged.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 48
+    },
+    "name": {
+      "description": "Official product or publication name, as the maker writes it.",
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 60
+    },
+    "stage": {
+      "description": "Lifecycle stage. Each stage maps to exactly one guide in docs/.",
+      "type": "string",
+      "enum": [
+        "research-and-discovery",
+        "ia-flows-and-wireframing",
+        "visual-direction-and-assets",
+        "ui-systems-and-tokens",
+        "ai-component-libraries-and-mcps",
+        "prototyping-testing-and-qa",
+        "foundational-ux-standards"
+      ]
+    },
+    "category": {
+      "description": "Short Title Case grouping within the stage, e.g. `MCP Server` or `Component Registry`.",
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 40
+    },
+    "url": {
+      "description": "Canonical HTTPS homepage or documentation URL. No tracking parameters.",
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[^\\s?#]+$",
+      "maxLength": 200
+    },
+    "github_repo": {
+      "description": "`owner/repo` of the primary maintained public repository, or null when there is none.",
+      "type": ["string", "null"],
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "pricing": {
+      "type": "string",
+      "enum": ["free", "freemium", "paid", "open-source"]
+    },
+    "license": {
+      "description": "SPDX identifier for open-source code, otherwise a plain label such as `Proprietary`.",
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 60
+    },
+    "mcp_support": {
+      "description": "True only when a first-party or officially endorsed MCP server exists.",
+      "type": "boolean"
+    },
+    "best_for": {
+      "description": "The specific job this resource does better than its alternatives.",
+      "type": "string",
+      "minLength": 40,
+      "maxLength": 240
+    },
+    "caveat": {
+      "description": "An honest limitation a practitioner would warn a colleague about.",
+      "type": "string",
+      "minLength": 40,
+      "maxLength": 240
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "deprecated"]
+    },
+    "last_verified": {
+      "description": "ISO 8601 date (UTC) of the last successful automated or manual check.",
+      "type": "string",
+      "format": "date"
+    },
+    "stars": {
+      "description": "Script-managed. GitHub star count at the last successful sync.",
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "link_status": {
+      "description": "Script-managed. `ok` = reachable, `restricted` = reachable but blocks automated clients, `dead` = 404/410 or unresolvable, `unverified` = transient failure or never checked.",
+      "type": "string",
+      "enum": ["ok", "restricted", "dead", "unverified"]
+    }
+  }
+}

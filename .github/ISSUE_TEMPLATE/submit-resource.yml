@@ -1,0 +1,122 @@
+name: Submit a resource
+description: Propose a tool, library, MCP server, design system or UX reference for the catalogue.
+title: "[Resource] "
+labels: ["resource-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a resource. Please read the [quality bar](../blob/main/CONTRIBUTING.md#quality-bar) first:
+        it must solve a real UI/UX bottleneck, be actively maintained, and be more than a thin wrapper.
+
+        A maintainer will review this issue and comment `@claude` to have it verified and added by pull request.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Exactly as the maker writes it.
+      placeholder: Style Dictionary
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Canonical https homepage or documentation URL, without tracking parameters.
+      placeholder: https://styledictionary.com
+    validations:
+      required: true
+  - type: input
+    id: github_repo
+    attributes:
+      label: GitHub repository
+      description: owner/repo of the primary maintained repository. Leave empty if there is none.
+      placeholder: style-dictionary/style-dictionary
+    validations:
+      required: false
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Lifecycle stage
+      description: Where is it used most?
+      options:
+        - research-and-discovery
+        - ia-flows-and-wireframing
+        - visual-direction-and-assets
+        - ui-systems-and-tokens
+        - ai-component-libraries-and-mcps
+        - prototyping-testing-and-qa
+        - foundational-ux-standards
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: Short Title Case grouping. Reuse an existing category from that stage's guide if one fits.
+      placeholder: Design Tokens
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options:
+        - open-source
+        - free
+        - freemium
+        - paid
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: SPDX identifier for open source (MIT, Apache-2.0), otherwise "Proprietary".
+      placeholder: Apache-2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: mcp_support
+    attributes:
+      label: MCP support
+      description: Is there a first-party or officially endorsed MCP server?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: textarea
+    id: best_for
+    attributes:
+      label: Best for
+      description: The specific job it does better than the alternatives. One or two plain sentences, no marketing copy.
+      placeholder: Compiling one token source into CSS variables, Tailwind themes, iOS and Android outputs in CI.
+    validations:
+      required: true
+  - type: textarea
+    id: caveat
+    attributes:
+      label: Caveat
+      description: The honest limitation you would warn a colleague about - pricing cliffs, lock-in, quality limits, maintenance risk.
+      placeholder: Configuration is code, and custom transforms take engineering time.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Links showing active maintenance and real use (changelog, releases, pricing page, practitioner write-ups). Which listed resource does it overlap with, and why is it still worth adding?
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched data/resources.json and this is not a duplicate.
+          required: true
+        - label: I have used this resource myself, or I have disclosed below that I have not.
+          required: true
+        - label: I have disclosed any affiliation with the maker in this issue.
+          required: true
