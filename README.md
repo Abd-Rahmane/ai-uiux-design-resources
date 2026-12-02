@@ -89,11 +89,11 @@ Generated from [`data/resources.json`](data/resources.json). Do not edit the tab
 | 3 | **Visual Direction & Assets** | [docs/03-visual-direction-and-assets.md](docs/03-visual-direction-and-assets.md) | 18 | 1 | 8 |
 | 4 | **UI Systems & Tokens** | [docs/04-ui-systems-and-tokens.md](docs/04-ui-systems-and-tokens.md) | 9 | 3 | 5 |
 | 5 | **AI Component Libraries & MCPs** | [docs/05-ai-component-libraries-and-mcps.md](docs/05-ai-component-libraries-and-mcps.md) | 17 | 5 | 12 |
-| 6 | **Prototyping, Testing & QA** | [docs/06-prototyping-testing-and-qa.md](docs/06-prototyping-testing-and-qa.md) | 7 | 3 | 3 |
+| 6 | **Prototyping, Testing & QA** | [docs/06-prototyping-testing-and-qa.md](docs/06-prototyping-testing-and-qa.md) | 8 | 3 | 4 |
 | 7 | **Foundational UX Standards** | [docs/07-foundational-ux-standards.md](docs/07-foundational-ux-standards.md) | 9 | 0 | 0 |
-| | **Total** | | **71** | **17** | **30** |
+| | **Total** | | **72** | **17** | **31** |
 
-_Last synced 2026-12-01. Stars and link health refresh every Monday._
+_Last synced 2026-12-02. Stars and link health refresh every Monday._
 
 ### Full index
 
@@ -187,6 +187,7 @@ _Last synced 2026-12-01. Stars and link health refresh every Monday._
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP Server | open-source | ✅ | [★ 60.1k](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Agent-run performance traces, Lighthouse audits, console and network inspection in live Chrome, closing the loop between generated UI and measured quality. |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP Server | open-source | ✅ | [★ 40.4k](https://github.com/microsoft/playwright-mcp) | Letting an agent drive a real browser through the accessibility tree to click through flows, fill forms and screenshot states at set breakpoints. |
 | [Attention Insight](https://attentioninsight.com) | Predictive Attention | paid | — | — | Predictive attention heatmaps on static mockups, to compare which layout variant makes the primary CTA most visually salient before any traffic. |
+| [Orkas](https://orkas.ai/use/ui-design/) | Prompt-to-App Prototyping | open-source | — | [repo](https://github.com/Orkas-AI/Orkas) | Reviewing how a brief or screenshot turns into responsive HTML and explicit loading, empty, error and permission states before an engineer implements the feature. |
 | [v0](https://v0.app) | Prompt-to-App Prototyping | freemium | — | — | Turning a prompt, screenshot or Figma frame into a running Next.js and shadcn/ui prototype you can deploy and share by URL in minutes. |
 
 #### 7 · Foundational UX Standards

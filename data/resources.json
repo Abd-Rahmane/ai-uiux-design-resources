@@ -986,6 +986,21 @@
     "link_status": "ok"
   },
   {
+    "id": "orkas",
+    "name": "Orkas",
+    "stage": "prototyping-testing-and-qa",
+    "category": "Prompt-to-App Prototyping",
+    "url": "https://orkas.ai/use/ui-design/",
+    "github_repo": "Orkas-AI/Orkas",
+    "pricing": "open-source",
+    "license": "MIT",
+    "mcp_support": false,
+    "best_for": "Reviewing how a brief or screenshot turns into responsive HTML and explicit loading, empty, error and permission states before an engineer implements the feature.",
+    "caveat": "Budget time to validate the generated interactions and accessibility. The design artifact and handoff notes still need production implementation and testing.",
+    "status": "active",
+    "last_verified": "2026-12-02"
+  },
+  {
     "id": "playwright-mcp",
     "name": "Playwright MCP",
     "stage": "prototyping-testing-and-qa",
