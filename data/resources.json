@@ -12,7 +12,7 @@
     "best_for": "Turning piles of interview recordings into tagged themes and a searchable repository that PMs and designers can query in plain language.",
     "caveat": "AI-generated themes flatten nuance and over-weight talkative participants, so spot-check clusters against raw quotes. Seats get expensive beyond a small team.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -28,7 +28,7 @@
     "best_for": "Running unmoderated prototype and tree tests on Figma files, with AI follow-up questions and summarised results back within hours.",
     "caveat": "Panel respondents skew toward professional testers, the free tier caps studies per month, and AI summaries hide small-sample noise behind confident wording.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -44,8 +44,8 @@
     "best_for": "Free session replays and click/scroll heatmaps with AI session summaries: the cheapest way to see where real users stall, rage-click or abandon.",
     "caveat": "Shows what happened, never why. Recording retention is limited, and it needs a consent banner in GDPR regions because it sets cookies by default.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 2799,
+    "last_verified": "2026-12-15",
+    "stars": 2814,
     "link_status": "ok"
   },
   {
@@ -61,7 +61,7 @@
     "best_for": "Source-grounded synthesis: load transcripts, survey exports and reports, then ask questions that come back with citations to the exact passage.",
     "caveat": "Per-notebook source limits apply and it will not tag or quantify findings. Check your organisation's policy before uploading participant PII.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -77,7 +77,7 @@
     "best_for": "Stress-testing an interview guide or value proposition against LLM-simulated personas before spending recruiting budget on real participants.",
     "caveat": "Simulated participants are agreeable and never surprise you. Treat output as hypothesis generation only and never cite it as user evidence.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -93,8 +93,8 @@
     "best_for": "Deliberately rough wireframes and flow sketches that keep reviewers arguing about structure instead of pixels. Text-to-diagram handles first drafts.",
     "caveat": "No components, auto-layout or handoff, so anything worth keeping gets redrawn in a real design tool. Team workspaces are a paid add-on.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 136682,
+    "last_verified": "2026-12-15",
+    "stars": 137424,
     "link_status": "ok"
   },
   {
@@ -110,7 +110,7 @@
     "best_for": "Prompt-generated flowcharts, sitemaps and workshop boards that live next to the design files they describe, so flows and screens stay linked.",
     "caveat": "Generated diagrams are generic happy paths; you must add error, empty and permission states yourself. AI features draw on paid-plan credits.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -126,8 +126,8 @@
     "best_for": "Text-based flow, sequence and state diagrams that LLMs write reliably and that diff cleanly in pull requests alongside the spec.",
     "caveat": "Auto-layout gets tangled past roughly 30 nodes and visual control is minimal, so split large flows into several small diagrams.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 91320,
+    "last_verified": "2026-12-15",
+    "stars": 91451,
     "link_status": "ok"
   },
   {
@@ -143,8 +143,8 @@
     "best_for": "Large cross-functional mapping sessions (journey maps, service blueprints, affinity clustering) where non-designers need to contribute directly.",
     "caveat": "Boards sprawl and become write-only. Nothing ties a Miro flow to shipped screens, so diagrams drift from the product within a sprint or two.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 174,
+    "last_verified": "2026-12-15",
+    "stars": 177,
     "link_status": "ok"
   },
   {
@@ -160,7 +160,7 @@
     "best_for": "Going from a one-paragraph brief to a marketing-site sitemap and section-level wireframes in minutes, exportable to Figma and Webflow.",
     "caveat": "Built for marketing sites, not product UI. Output leans on the same hero-features-CTA rhythm, so restructure it before showing a client.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -176,7 +176,7 @@
     "best_for": "Fast divergent exploration: a prompt or sketch becomes several multi-screen UI directions you can export to Figma or front-end code.",
     "caveat": "A Google Labs experiment with usage quotas and no continuity promise. Screens look plausible but ignore your design system unless you supply a DESIGN.md.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -192,8 +192,8 @@
     "best_for": "A full 3D engine with physics, a GUI layer, a scene inspector and a browser playground built in, suited to product configurators and app-like 3D where Three.js would need many add-ons.",
     "caveat": "A larger bundle and a more engine-like API than Three.js, with fewer design-led examples and community helpers, so decorative hero scenes take more work for less payoff.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 26559,
+    "last_verified": "2026-12-15",
+    "stars": 26675,
     "link_status": "ok"
   },
   {
@@ -209,7 +209,7 @@
     "best_for": "A long-running source of WebGL, GSAP and Three.js tutorials and demos with source code, useful for seeing how a specific award-style effect is actually built.",
     "caveat": "Demos chase visual impact, not accessibility or performance budgets. Treat them as technique references and rebuild with reduced-motion, keyboard and mobile constraints.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -225,8 +225,8 @@
     "best_for": "Shipping After Effects and Lottie animations in a compressed single-file format with theming and simple state machines, played by a small WebAssembly runtime on web and mobile.",
     "caveat": "Interactivity is basic next to Rive, complex After Effects features do not all export, and long vector animations still cost CPU. Supply a static fallback for reduced motion.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 967,
+    "last_verified": "2026-12-15",
+    "stars": 979,
     "link_status": "ok"
   },
   {
@@ -242,7 +242,7 @@
     "best_for": "Free, commercially usable display and text families (Satoshi, Clash, General Sans) that get a project out of the Inter and Roboto default.",
     "caveat": "Small catalogue, and its popular faces are now common on startup sites. Read the ITF licence before bundling font files in an open-source repo.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -258,8 +258,8 @@
     "best_for": "Short cinematic product and brand clips with preset camera moves, with several video and image models behind one account that an agent can drive through its MCP server and skills.",
     "caveat": "Credit pricing is hard to predict and varies by region, and MCP use needs a paid plan and is excluded from unlimited allowances. It makes marketing footage, not interface assets.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 2117,
+    "last_verified": "2026-12-15",
+    "stars": 2191,
     "link_status": "ok"
   },
   {
@@ -275,8 +275,8 @@
     "best_for": "A consistent 24px stroke icon set with tree-shakeable packages for every major framework. It is the icon vocabulary LLMs already know.",
     "caveat": "Ubiquity makes it a tell for templated UI. Brand logos were removed, and the stroke-only style has no filled variants for active states.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 26188,
+    "last_verified": "2026-12-15",
+    "stars": 26485,
     "link_status": "ok"
   },
   {
@@ -292,7 +292,7 @@
     "best_for": "Moodboards and art-direction exploration. Style references and personalisation hold a consistent aesthetic across dozens of images.",
     "caveat": "No free tier, raster only, and unreliable for legible UI or text. Cheaper plans generate publicly by default, which matters for client work.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "restricted"
   },
   {
@@ -308,8 +308,8 @@
     "best_for": "Building perceptually even colour scales and checking P3 gamut limits, so lightness steps look uniform and contrast stays predictable.",
     "caveat": "A single-colour picker, not a palette manager. You still assemble scales by hand and supply sRGB fallbacks for older browsers.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 2030,
+    "last_verified": "2026-12-15",
+    "stars": 2039,
     "link_status": "ok"
   },
   {
@@ -325,8 +325,8 @@
     "best_for": "Ready-made canvas shaders (mesh gradients, grain, dithering, liquid metal) as React components or plain JS with no dependencies, for atmospheric backgrounds without writing GLSL.",
     "caveat": "A fixed set of effects with parameters, not a shader toolkit. Full-bleed animated shaders cost battery and GPU time, so cap resolution and pause them off-screen.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 4071,
+    "last_verified": "2026-12-15",
+    "stars": 4187,
     "link_status": "ok"
   },
   {
@@ -342,8 +342,8 @@
     "best_for": "Building Three.js scenes as React components with state and hooks, alongside the drei helpers for controls, loaders and staging. The practical route to 3D inside a React or Next.js app.",
     "caveat": "You still need to understand Three.js when something breaks, per-frame React state updates wreck frame rate, and the canvas must be client-only in server-rendered apps.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 34072,
+    "last_verified": "2026-12-15",
+    "stars": 34383,
     "link_status": "ok"
   },
   {
@@ -359,7 +359,7 @@
     "best_for": "Judging a palette and type pairing on a realistic page layout instead of isolated swatches, then exporting CSS variables or a Tailwind config.",
     "caveat": "Covers five colour roles only, with no semantic states and no multi-step scales. It is a starting point for a system, not the system.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -375,7 +375,7 @@
     "best_for": "Generating real, editable SVG icons and illustrations in a locked brand style. One of the few generators that outputs true vectors.",
     "caveat": "Vector output often carries messy, excessive anchor points that need cleanup. Free-plan generations are public, so read the licence terms before commercial use.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -391,8 +391,8 @@
     "best_for": "Interactive vector animation driven by state machines, for icons, illustrations and loaders that respond to input, with small files and runtimes for web, iOS, Android and Flutter.",
     "caveat": "Its own editor and file format mean a learning curve and lock-in, team features need paid seats, and you must add reduced-motion handling yourself.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 1048,
+    "last_verified": "2026-12-15",
+    "stars": 1067,
     "link_status": "ok"
   },
   {
@@ -408,7 +408,7 @@
     "best_for": "Generating and then editing video in one place (image-to-video, restyling, a timeline editor) for hero loops and product films that need revisions rather than one-shot clips.",
     "caveat": "Credits drain quickly at higher resolutions and durations, free output is watermarked, and commercial use needs a paid plan.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -424,7 +424,7 @@
     "best_for": "Browser-based interactive 3D scenes for hero sections and product moments, with web embeds and React export that need no 3D pipeline.",
     "caveat": "Scenes get heavy fast and can wreck LCP on mobile. Budget a static poster fallback and lazy-load the runtime. AI generation uses separate credits.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -440,8 +440,8 @@
     "best_for": "The standard WebGL and WebGPU library for custom 3D on the web: product viewers, shader backgrounds and interactive scenes, with the largest pool of examples for agents to draw on.",
     "caveat": "Low level: you own the render loop, asset pipeline, disposal and performance. Frequent releases with breaking changes mean generated code often targets an older API.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 119983,
+    "last_verified": "2026-12-15",
+    "stars": 121188,
     "link_status": "ok"
   },
   {
@@ -457,8 +457,8 @@
     "best_for": "Declarative Three.js scenes as Svelte components, with helper packages for controls, physics and glTF loading. The equivalent of React Three Fiber for Svelte and SvelteKit projects.",
     "caveat": "A much smaller community than React Three Fiber, so there are fewer examples and agents often answer with React syntax. You still need Three.js knowledge to debug scenes.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 3371,
+    "last_verified": "2026-12-15",
+    "stars": 3377,
     "link_status": "ok"
   },
   {
@@ -474,7 +474,7 @@
     "best_for": "A no-code editor for layered WebGL effects and interactive hero scenes that exports an embed for Webflow, Framer or plain HTML, so designers ship shader work without a developer.",
     "caveat": "Scenes embed through its hosted script, so you depend on the service staying up. Check what the free plan allows on commercial sites, and its look is now common on startup pages.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -490,8 +490,8 @@
     "best_for": "Ready-made DESIGN.md files reverse-engineered from well-known product sites. Useful as worked examples of the format or as a starting point to adapt.",
     "caveat": "These are third-party analyses, not the brands' real systems, and shipping one unchanged clones another company's look. Treat them as study material and write your own.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 130188,
+    "last_verified": "2026-12-15",
+    "stars": 140563,
     "link_status": "ok"
   },
   {
@@ -507,8 +507,8 @@
     "best_for": "The vendor-neutral JSON format for tokens. Adopting its $value and $type shape keeps tokens portable across Figma, Penpot, Tokens Studio and build tools.",
     "caveat": "A community group report, not a W3C standard. Tool support for the newer colour and resolver modules is uneven, so test your round-trip.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 2193,
+    "last_verified": "2026-12-15",
+    "stars": 2205,
     "link_status": "ok"
   },
   {
@@ -524,8 +524,8 @@
     "best_for": "A plain-text format pairing exact token values with the reasoning behind them, so coding agents apply your system instead of their defaults.",
     "caveat": "A young, Google-led format that is still changing. Agents treat it as guidance rather than a constraint, so you still need linting and visual review.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 29255,
+    "last_verified": "2026-12-15",
+    "stars": 29995,
     "link_status": "ok"
   },
   {
@@ -541,7 +541,7 @@
     "best_for": "The shared canvas most teams already use. Variables, auto layout, Dev Mode and Make give tokens and components one home designers and engineers both read.",
     "caveat": "Variable modes, Dev Mode seats and AI credits sit behind paid tiers, and AI-generated layers still need manual auto-layout and naming cleanup.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -557,8 +557,8 @@
     "best_for": "Open-source, self-hostable design tool where layouts are real CSS flex and grid and tokens are native, so design decisions map directly to code.",
     "caveat": "Plugin and community-file ecosystem is a fraction of Figma's, performance on very large files still lags, and importing Figma files loses fidelity.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 63034,
+    "last_verified": "2026-12-15",
+    "stars": 63474,
     "link_status": "ok"
   },
   {
@@ -574,8 +574,8 @@
     "best_for": "The living inventory of coded components and their states. Its MCP addon lets agents look up real props and stories instead of inventing an API.",
     "caveat": "Stories rot unless they are tested in CI, setup cost is high for small projects, and the MCP addon only helps if stories cover the states you care about.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 91836,
+    "last_verified": "2026-12-15",
+    "stars": 91947,
     "link_status": "ok"
   },
   {
@@ -591,8 +591,8 @@
     "best_for": "Compiling one token source into CSS variables, Tailwind themes, iOS and Android outputs in CI. The de facto build step for DTCG tokens.",
     "caveat": "Configuration is code: custom transforms and formats take engineering time, and the v3-to-v4 config changes broke many older tutorials.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 4908,
+    "last_verified": "2026-12-15",
+    "stars": 4942,
     "link_status": "ok"
   },
   {
@@ -608,8 +608,8 @@
     "best_for": "Managing tokens as JSON inside Figma with Git sync, so the same token file drives both Figma styles and code through Style Dictionary.",
     "caveat": "Adds a second source of truth beside native Figma variables. Multi-file sync and themes need a paid plan, and the learning curve is real.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 1634,
+    "last_verified": "2026-12-15",
+    "stars": 1638,
     "link_status": "ok"
   },
   {
@@ -625,8 +625,8 @@
     "best_for": "Visually editing a shadcn/ui theme (colour, radius, shadow, type) and exporting Tailwind v4 CSS variables. The fastest fix for default-looking shadcn.",
     "caveat": "It themes surface tokens only and cannot change component structure or density. Its preset themes are becoming as recognisable as the defaults.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 10597,
+    "last_verified": "2026-12-15",
+    "stars": 10644,
     "link_status": "ok"
   },
   {
@@ -642,8 +642,8 @@
     "best_for": "Generating a UI component from a prompt inside your IDE, grounded in a community registry of shadcn-style components rather than model memory.",
     "caveat": "Needs an API key with limited free generations. Output quality tracks whatever the community published, and your prompt goes to a third-party service.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 6710,
+    "last_verified": "2026-12-15",
+    "stars": 7034,
     "link_status": "ok"
   },
   {
@@ -659,8 +659,8 @@
     "best_for": "A small modular animation engine for DOM, SVG and JS objects with timelines, staggering, scroll and drag utilities. A lighter, MIT-licensed alternative to GSAP.",
     "caveat": "Version 4 rewrote the API, so most tutorials and much model knowledge describe v3 syntax that no longer runs. Its plugin range and community are smaller than GSAP's.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 75318,
+    "last_verified": "2026-12-15",
+    "stars": 75839,
     "link_status": "ok"
   },
   {
@@ -676,8 +676,8 @@
     "best_for": "Actively developed headless React components from Radix, Floating UI and MUI alumni. A current foundation for building a custom design system.",
     "caveat": "A younger API with fewer community examples, so LLMs often write Radix-style props that do not exist. Feed your agent the docs before it writes code.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 11542,
+    "last_verified": "2026-12-15",
+    "stars": 11641,
     "link_status": "ok"
   },
   {
@@ -693,8 +693,8 @@
     "best_for": "Agent skills that encode a design engineer's rules for animation and interaction polish, such as easing choice, duration and when not to animate, with a review command.",
     "caveat": "One practitioner's taste, tuned to restrained product UI. Coverage is mostly motion and interaction detail, so it will not fix layout, colour or content problems.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 61799,
+    "last_verified": "2026-12-15",
+    "stars": 65384,
     "link_status": "ok"
   },
   {
@@ -710,8 +710,8 @@
     "best_for": "Giving a coding agent real design context (frame structure, variables, Code Connect mappings) instead of a screenshot, for faithful design-to-code.",
     "caveat": "Rate limits are tight on free and View seats, and results depend on file hygiene: unnamed layers and detached styles produce equally messy code.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 2251,
+    "last_verified": "2026-12-15",
+    "stars": 2631,
     "link_status": "ok"
   },
   {
@@ -727,9 +727,9 @@
     "best_for": "A free community Figma MCP that trims API responses down to layout and style essentials and works on any Figma plan through a personal access token.",
     "caveat": "Read-only and unofficial. It skips Code Connect context, and a personal access token exposes every file your account can open.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 16356,
-    "link_status": "unverified"
+    "last_verified": "2026-12-15",
+    "stars": 16441,
+    "link_status": "ok"
   },
   {
     "id": "frontend-design-skill",
@@ -744,8 +744,8 @@
     "best_for": "Anthropic's official Claude Code plugin that makes the agent commit to a palette, type pairing and layout plan, and critique that plan, before it writes interface code.",
     "caveat": "Guidance only, with no component or token library behind it, so results vary between runs. The star count shown belongs to the whole plugin directory, not this skill.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 48881,
+    "last_verified": "2026-12-15",
+    "stars": 49890,
     "link_status": "ok"
   },
   {
@@ -761,8 +761,8 @@
     "best_for": "Timeline-sequenced and scroll-driven animation (ScrollTrigger, SplitText, MorphSVG) for marketing and storytelling pages. Every plugin has been free since the Webflow acquisition.",
     "caveat": "Not open source: the licence bars use in tools that compete with Webflow. In React it needs the useGSAP hook and careful cleanup, and agents often write outdated plugin imports.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 31628,
+    "last_verified": "2026-12-15",
+    "stars": 32264,
     "link_status": "ok"
   },
   {
@@ -778,8 +778,8 @@
     "best_for": "Official skills that teach coding agents current GSAP usage (timelines, ScrollTrigger, plugin registration, React cleanup), removing the commonest mistakes in generated animation code.",
     "caveat": "It teaches correct API use, not taste: an agent will still over-animate unless you give it a motion spec. Check it against recent GSAP releases, as updates are infrequent.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 19379,
+    "last_verified": "2026-12-15",
+    "stars": 19956,
     "link_status": "ok"
   },
   {
@@ -795,8 +795,8 @@
     "best_for": "Named design commands for coding agents (critique, audit, polish, bolder) plus a project brief file, so you can steer and review generated UI with a shared vocabulary.",
     "caveat": "By its own account it is strongest at refining interfaces that already exist, less so at new pages. Its opinionated rules can pull against an established brand.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 120145,
+    "last_verified": "2026-12-15",
+    "stars": 126570,
     "link_status": "ok"
   },
   {
@@ -812,8 +812,8 @@
     "best_for": "Smooth scrolling that keeps the native scroll position, so position sticky, anchor links and scroll-linked animation keep working. A common base under GSAP ScrollTrigger pages.",
     "caveat": "Changing how scroll feels is a usability risk: it can fight trackpads, nested scroll areas and assistive tech. Disable it for prefers-reduced-motion and test on low-end phones.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 17584,
+    "last_verified": "2026-12-15",
+    "stars": 17803,
     "link_status": "ok"
   },
   {
@@ -829,8 +829,8 @@
     "best_for": "Drop-in animated landing-page pieces (marquees, bento grids, animated beams) installed through the shadcn CLI or its own MCP server.",
     "caveat": "The effects are instantly recognisable and easy to overuse. Verify prefers-reduced-motion handling yourself, and note that paid templates are sold separately.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 23771,
+    "last_verified": "2026-12-15",
+    "stars": 24209,
     "link_status": "ok"
   },
   {
@@ -846,8 +846,8 @@
     "best_for": "Production animation for React, Vue and vanilla JS (layout transitions, gestures, scroll-linking) with an API LLMs know well from Framer Motion.",
     "caveat": "Agents often emit the old framer-motion import and outdated APIs. The full bundle is sizeable unless you use LazyMotion, and some examples are paywalled.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 35952,
+    "last_verified": "2026-12-15",
+    "stars": 36556,
     "link_status": "ok"
   },
   {
@@ -863,8 +863,8 @@
     "best_for": "Unstyled, accessible behaviour for hard widgets (dialogs, menus, popovers) when you want full visual control without re-solving focus management.",
     "caveat": "Release pace slowed after the WorkOS acquisition and several long-standing issues remain open. Evaluate Base UI before starting a new system on it.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 19727,
+    "last_verified": "2026-12-15",
+    "stars": 19790,
     "link_status": "ok"
   },
   {
@@ -880,8 +880,8 @@
     "best_for": "A large library of animated React pieces (text effects, backgrounds, cursors) that copy into your project in JavaScript or TypeScript, with CSS or Tailwind variants.",
     "caveat": "The Commons Clause bars reselling the components. Many effects are canvas or WebGL heavy, cost performance on mobile, and are quickly recognisable when used unchanged.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 53165,
+    "last_verified": "2026-12-15",
+    "stars": 54253,
     "link_status": "ok"
   },
   {
@@ -897,8 +897,8 @@
     "best_for": "Copy-in React components you own and edit, plus a registry format and MCP server that let agents install and compose components correctly.",
     "caveat": "Unmodified, it is the most recognisable template look on the web. You inherit maintenance of every copied file, with no upgrade path but diffs.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 129654,
+    "last_verified": "2026-12-15",
+    "stars": 130607,
     "link_status": "ok"
   },
   {
@@ -914,9 +914,9 @@
     "best_for": "A searchable database of UI styles, palettes, font pairings and per-industry rules that an agent queries to pick a design system before it writes any code.",
     "caveat": "It is a lookup table, not judgement: recommendations come from fixed lists, so projects in the same industry converge on the same picks. It needs Python installed locally.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 156848,
-    "link_status": "unverified"
+    "last_verified": "2026-12-15",
+    "stars": 163770,
+    "link_status": "ok"
   },
   {
     "id": "attention-insight",
@@ -931,7 +931,7 @@
     "best_for": "Predictive attention heatmaps on static mockups, to compare which layout variant makes the primary CTA most visually salient before any traffic.",
     "caveat": "Models bottom-up visual saliency for the first few seconds only. It cannot predict task success or intent and does not replace eye-tracking or A/B data.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -947,8 +947,8 @@
     "best_for": "The rules engine behind most accessibility tooling. Run it in CI through Playwright or Storybook to block WCAG 2.2 A and AA regressions with few false positives.",
     "caveat": "Automated rules catch only a minority of real WCAG failures. Keyboard, screen-reader and focus-order testing remain manual work.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 7944,
+    "last_verified": "2026-12-15",
+    "stars": 8023,
     "link_status": "ok"
   },
   {
@@ -964,8 +964,8 @@
     "best_for": "Agent-run performance traces, Lighthouse audits, console and network inspection in live Chrome, closing the loop between generated UI and measured quality.",
     "caveat": "Chrome only, and it exposes everything in the attached browser profile to the agent. Use a dedicated profile, never your logged-in one.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 60067,
+    "last_verified": "2026-12-15",
+    "stars": 63656,
     "link_status": "ok"
   },
   {
@@ -981,8 +981,8 @@
     "best_for": "Code-backed prototyping in your real repository: it reads your components and tokens, connects MCP servers, and checks its own work in a browser.",
     "caveat": "Needs a paid plan or API credits and some comfort with a terminal or IDE. Without a DESIGN.md and screenshots in the loop it produces competent but generic UI.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 157754,
+    "last_verified": "2026-12-15",
+    "stars": 159291,
     "link_status": "ok"
   },
   {
@@ -998,8 +998,8 @@
     "best_for": "Letting an agent drive a real browser through the accessibility tree to click through flows, fill forms and screenshot states at set breakpoints.",
     "caveat": "Snapshots describe structure, not appearance, so pair them with screenshots for visual checks. Long sessions burn context quickly on large pages.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 40388,
+    "last_verified": "2026-12-15",
+    "stars": 41031,
     "link_status": "ok"
   },
   {
@@ -1015,7 +1015,7 @@
     "best_for": "Catching contrast, touch-target and focus-order problems inside Figma before handoff, with vision simulations that designers actually run.",
     "caveat": "Most checks beyond contrast sit behind a paid plan, and a compliant design file says nothing about what the coded build does.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -1031,8 +1031,8 @@
     "best_for": "Turning a prompt, screenshot or Figma frame into a running Next.js and shadcn/ui prototype you can deploy and share by URL in minutes.",
     "caveat": "Everything trends toward the default shadcn look unless you supply tokens up front, and credit-based pricing makes long iterative sessions costly.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "link_status": "ok"
+    "last_verified": "2026-12-15",
+    "link_status": "restricted"
   },
   {
     "id": "nng-heuristics",
@@ -1047,7 +1047,7 @@
     "best_for": "The standard rubric for heuristic evaluation, structured enough to drive an LLM audit that returns findings mapped to a named heuristic.",
     "caveat": "Written in 1994 for desktop software. It says little about AI, conversational or gesture interfaces, and agreement between evaluators is famously low.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -1063,7 +1063,7 @@
     "best_for": "Authoritative conventions for iOS, iPadOS, macOS, watchOS and visionOS, including Liquid Glass. Required reading before App Store review.",
     "caveat": "Covers Apple platforms only and is rewritten each OS cycle. LLM knowledge of it is usually a version behind, so link the live page in prompts.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -1079,8 +1079,8 @@
     "best_for": "Reference keyboard interaction and ARIA roles for composite widgets like tabs, comboboxes and tree views. The spec to check generated components against.",
     "caveat": "Its examples are demonstrations, not production code, and mobile screen-reader support is not guaranteed. Prefer native HTML elements whenever they exist.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 1369,
+    "last_verified": "2026-12-15",
+    "stars": 1373,
     "link_status": "ok"
   },
   {
@@ -1096,7 +1096,7 @@
     "best_for": "Comic-style teardowns of real product flows that tie each friction point to a named psychology principle. Good fuel for onboarding and CRO critique.",
     "caveat": "Opinionated analyses written without access to the companies' data, and the newsletter and cheat sheets funnel toward a paid course.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -1112,7 +1112,7 @@
     "best_for": "A quick illustrated reference to Fitts's, Hick's, Jakob's and other laws. Handy shared vocabulary for prompts and design critiques.",
     "caveat": "One-paragraph summaries strip the experimental context. Several of the laws are heuristics with contested evidence, so do not cite them as proof.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -1128,7 +1128,7 @@
     "best_for": "A complete open design system with tokenised colour roles, dynamic colour and the M3 Expressive motion guidance. The native baseline on Android.",
     "caveat": "Strongly Google-flavoured: applied unmodified, a product reads as an Android app, and web component support trails Jetpack Compose.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -1144,7 +1144,7 @@
     "best_for": "Searching a large library of real shipped app screens and full flows by pattern, to see how mature products solved onboarding or paywalls.",
     "caveat": "Most of the library and all flows need a subscription, and screenshots show what shipped, not whether it worked.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -1160,7 +1160,7 @@
     "best_for": "Comparing how dozens of public design systems name, structure and document the same component before you design your own.",
     "caveat": "An index of links, so depth depends on each source system. It is maintained by one person and coverage of newer systems can lag.",
     "status": "active",
-    "last_verified": "2026-12-01",
+    "last_verified": "2026-12-15",
     "link_status": "ok"
   },
   {
@@ -1176,8 +1176,8 @@
     "best_for": "The normative success criteria that accessibility laws and procurement rules reference. The source to quote when an audit finding is disputed.",
     "caveat": "Dense and written for testability, not learning, and passing AA does not guarantee a usable product. Start from the Understanding documents.",
     "status": "active",
-    "last_verified": "2026-12-01",
-    "stars": 1537,
+    "last_verified": "2026-12-15",
+    "stars": 1545,
     "link_status": "ok"
   }
 ]
